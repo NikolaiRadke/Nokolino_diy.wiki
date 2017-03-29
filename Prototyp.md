@@ -12,7 +12,9 @@ Für den Prototyp werden, neben dem obligatorischen Steckbrett samt Kabeln bzw. 
 
 ![Steckbrettnokolino](http://www.nikolairadke.de/NOKOlino/nokolino_prototyp.png)  
 
-Als **Stromquelle** kann der Akku, sofern er geladen ist, oder ein Netzteil verwendet werden. Die Spannung sollte über **3,3V** und unter **5,1V** liegen. Hierfür wird die obere Reihe des Steckbrettes mit GND, die untere mit Plus verbunden.  
+### Stromquelle  
+
+Dazu kann der Akku, sofern er geladen ist, oder ein Netzteil verwendet werden. Die Spannung sollte über **3,3V** und unter **5,1V** liegen. Hierfür wird die obere Reihe des Steckbrettes mit GND, die untere mit Plus verbunden.  
 
 ### JQ6500-16p  
 
@@ -20,4 +22,16 @@ Das MP3-Modul wird nun mit dem ATTiny verbunden. Im Wesentlichen sind das zwei L
 
 * **Busy** (Pin 8) an **A2** (Pin 3)
 * **RX** (Pin 10) an **D1** (Pin 7)  
+
+### Button 
+
+Mit dem Knopf wird NOKOlinos Bauch gekitztelt. Später werden es vier Buttons sein. Der Button wird auf der einen Seite mit **D2** (Pin 7) und auf der anderen Seite mit **GND** verbunden.  
+
+### Lautsprecher
+
+Der Lautsprecher kommt direkt an den Verstärkerausgang des MP3-Moduls:
+
+* **Pin 16** (SPK+) an **+**  
+* **Pin 15** (SPK-) an **-**  
+
 
