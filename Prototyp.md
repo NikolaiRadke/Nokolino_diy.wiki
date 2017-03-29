@@ -12,10 +12,6 @@ Für den Prototyp werden, neben dem obligatorischen Steckbrett samt Kabeln bzw. 
 
 ![Steckbrettnokolino](http://www.nikolairadke.de/NOKOlino/nokolino_prototyp.png)  
 
-### Stromquelle  
-
-Dazu kann der Akku, sofern er geladen ist, oder ein Netzteil verwendet werden. Die Spannung sollte über **3,3V** und unter **5,1V** liegen. Hierfür wird die obere Reihe des Steckbrettes mit GND, die untere mit Plus verbunden.  
-
 ### JQ6500-16p  
 
 Das MP3-Modul wird nun mit dem ATTiny verbunden. Im Wesentlichen sind das zwei Leitungen: **Busy**, um festzustellen, ob gerade eine MP3 abgespielt wird, damit fällt NOKOlino sich nicht selbst ins Wort, und **RX**, worüber die Steuersignale vom ATTiny an das Modul gesendet werden:  
@@ -34,4 +30,15 @@ Der Lautsprecher kommt direkt an den Verstärkerausgang des MP3-Moduls:
 * **Pin 16** (SPK+) an **+**  
 * **Pin 15** (SPK-) an **-**  
 
+### Stromquelle  
+
+Zum Schluss braucht NOKOlino natürlich Strom. Dazu kann der Akku, sofern er geladen ist, oder ein Netzteil verwendet werden. Die Spannung sollte über **3,3V** und unter **5,1V** liegen. Hierfür wird die obere Reihe des Steckbrettes mit GND, die untere mit Plus verbunden.  
+
+Nun kann NOKOlino getestet werden. Wird der Knopf gedrückt, sollte NOKOlino das mit einer Reaktion quittieren. Kurz danach gleich nochmal. Sollte die Pause zwischen den Reaktionen zu lang sein (etwa 8 Sekunden), so stimmt was mit der Busy-Verbindung nicht. Dazu die Leitung prüfen und ggf. den Sketch anpassen. 
+
+Nach einiger Zeit sollte sich NOKOlino auch von alleine melden. Fällt die Spannung unter **3,6V**, so warnt er mit einem PIEP. Bei einer Spannung unter **3,3V** sollte er keinen Mucks mehr von sich geben.  
+
+### Fertig.  
+
+Naja, fast. Nun muss NOKOlino noch alltagstauglich gemacht werden. Wie das geht wird in den nächsten Kapiteln beschrieben.
 
