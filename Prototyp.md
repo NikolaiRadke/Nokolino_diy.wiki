@@ -14,6 +14,8 @@ Für den Prototyp werden, neben dem obligatorischen Steckbrett samt Kabeln bzw. 
 
 Als **Stromquelle** kann der Akku, sofern er geladen ist, oder ein Netzteil verwendet werden. Die Spannung sollte über **3,3V** und unter **5,1V** liegen. Hierfür wird die obere Reihe des Steckbrettes mit GND, die untere mit Plus verbunden.  
 
+### JQ6500-16p  
+
 Das MP3-Modul wird nun mit dem ATTiny verbunden. Im Wesentlichen sind das zwei Leitungen: **Busy**, um festzustellen, ob gerade eine MP3 abgespielt wird, damit fällt NOKOlino sich nicht selbst ins Wort, und **RX**, worüber die Steuersignale vom ATTiny an das Modul gesendet werden:  
 
 * **Busy** (Pin 8) an **A2** (Pin 3)
