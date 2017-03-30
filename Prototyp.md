@@ -36,7 +36,7 @@ Zum Schluss braucht NOKOlino natürlich Strom. Dazu kann der Akku, sofern er gel
 
 Nun kann NOKOlino getestet werden. Wird der Knopf gedrückt, sollte NOKOlino das mit einer Reaktion quittieren. Kurz danach gleich nochmal. Sollte die Pause zwischen den Reaktionen zu lang sein (etwa 8 Sekunden), so stimmt was mit der Busy-Verbindung nicht. Dazu die Leitung prüfen und ggf. den Sketch anpassen. 
 
-Nach einiger Zeit sollte sich NOKOlino auch von alleine melden. Fällt die Spannung unter **3,6V**, so warnt er mit einem PIEP. Bei einer Spannung unter **3,3V** sollte er keinen Mucks mehr von sich geben.  
+Nach einiger Zeit sollte sich NOKOlino auch von alleine melden. Fällt die Spannung unter **3,6V**, so warnt er mit einem *Piep*. Bei einer Spannung unter **3,3V** sollte er keinen Mucks mehr von sich geben.  
 
 ## Fertig.  
 
