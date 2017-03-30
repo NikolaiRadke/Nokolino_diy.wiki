@@ -6,7 +6,7 @@
 [Benötige Module](NOKOlinos-Module)  
 [Liste der elekt. Bauteile](NOKOlinos-Bauteile-Liste)  
 [Benötigtes Material](NOKOlinos-Material)  
-[Einkaufsliste](Einkaufsliste)
+[Einkaufsliste](Einkaufsliste)  
 [Der ATTiny](Attiny)  
 [MP3s aufspielen](MP3s-aufspielen)  
 [Bauanleitung Prototyp](Prototyp)  
