@@ -32,7 +32,7 @@ Der Lautsprecher kommt direkt an den Verstärkerausgang des MP3-Moduls:
 
 ### Stromquelle  
 
-Zum Schluss braucht NOKOlino natürlich Strom. Dazu kann der Akku, sofern er geladen ist, oder ein Netzteil verwendet werden. Die Spannung sollte über **3,3V** und unter **5,1V** liegen. Hierfür wird die obere Reihe des Steckbrettes mit GND, die untere mit Plus verbunden.  
+Zum Schluss braucht NOKOlino natürlich Strom. Dazu kann der Akku, sofern er geladen ist, oder ein Netzteil verwendet werden. Die Spannung sollte zwischen **3,3V** und **5,0V** liegen. Hierfür wird die obere Reihe des Steckbrettes mit GND, die untere mit Plus verbunden.  
 
 Nun kann NOKOlino getestet werden. Wird der Knopf gedrückt, sollte NOKOlino das mit einer Reaktion quittieren. Kurz danach gleich nochmal. Sollte die Pause zwischen den Reaktionen zu lang sein (etwa 8 Sekunden), so stimmt was mit der Busy-Verbindung nicht. Dazu die Leitung prüfen und ggf. den Sketch anpassen. 
 
