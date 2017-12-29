@@ -18,3 +18,9 @@ Ebenso kommentiert er es, wenn sein Bauch gedrückt wird, er ist nämlich schrec
 
 ### Was kann man also mit ihm machen??
 Nun, was kann man mit einem Hamster machen? Gerne haben. Anfassen. Knuddeln. Mitnehmen. Freunden zeigen. Mitmenschen ärgern und NOKOlino unter das Bett legen, denn ein anständiges Monster mag Faxen!  
+
+### Anleitung
+Wie man NOKOlino bedient, wird in der -äußerst knappen- [Anleitung](Anleitung) beschrieben. Die liegt als PDF vor.
+
+### Weiter geht's
+Dieses Wiki soll wie bei NOKO jedoch keine Funktionsbeschreibung sein - dafür gibt es ja die Anleitung - hier soll beschrieben werden, wie jeder NOKOlino selber bauen kann. Daher geht es an dieser Stelle weiter mit der Beschreibung der verwendeten [Module](NOKOlinos-Module).
