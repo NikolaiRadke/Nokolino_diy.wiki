@@ -6,10 +6,12 @@ NOKO steht für NOras und NiKOs Monster. NOKOlino ist also ein kleiner NOKO.
 ### Was kann NOKOlino?
 Wenn rumsitzen und ab und an einen Kommentar von sich geben ein Können ist, so kann NOKOlino das wirklich gut.  
 **Bauchtaste**  
+  
 ![NOKOlino Bauch](http://www.nikolairadke.de/NOKOlino/nokolino_bauch.png)  
 Ebenso kommentiert er es, wenn sein Bauch gedrückt wird, er ist nämlich schrecklich kitzelig.  
   
 **USB-Anschluss und Ein-/Ausschalter**  
+  
 ![NOKOlino_USB](http://www.nikolairadke.de/NOKOlino/nokolino_usb.png)  
 Über zwei Tage lang unterhält er seine Mitmenschen und Mitmonster, bevor er wieder zum Füttern an die Steckdose muss. Und das Beste: Man kann ihn ausschalten, sofern man nicht gerne nachts geweckt werden will.  
 
