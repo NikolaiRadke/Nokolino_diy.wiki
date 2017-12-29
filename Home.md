@@ -12,3 +12,31 @@ NOKOlinos Bau nimmt etwa **Einen Tag** in Anspruch, das Nähen der Hülle ca. 4 
   
 ### Über dieses Wiki
 In diesem Wiki soll Schritt für Schritt erklärt werden, wie jeder zu seinem (oder seiner?) persönlichen NOKOlino gelangt. Struktur und auch Texte ähneln dem NOKO-Wiki, zur Wiedererkennung, auf Bewährtheitsgründen und natürlich aus Tippfaulheit. Ahem. Zunächst einmal empfehle ich, alle relevanten Teile auf einem Steckbrett zusammenzusetzen und den ATtiny zu programmieren. Das sollte, sofern alles vorhanden ist, etwa eine halbe Stunde in Anspruch nehmen. So kann NOKOlino erst einmal ausführlich getestet und den eigenen Wünschen nach modifiziert werden.
+
+### Benötigte Software:
+* Linux oder Windows (Mac kann mangels Mac nicht getestet werden)  
+* Arduino IDE 1.6.6 oder neuer (Empfohlen: 1.8.2) 
+* AVR Boards 1.6.9 oder neuer (Empfohlen: 1.6.18)
+* attiny Boards 1.0.2 von David A. Mellis  
+
+## Inhalt
+
+[Home](Home)  
+[Was kann NOKOlino?](Was-kann-NOKOlino)  
+[Anleitung](Anleitung)  
+[Benötige Module](NOKOlinos-Module)  
+[Liste der elekt. Bauteile](NOKOlinos-Bauteile-Liste)  
+[Benötigtes Material](NOKOlinos-Material)  
+[Einkaufsliste](Einkaufsliste)  
+[Der ATtiny](Attiny)  
+[MP3s aufspielen](MP3s-aufspielen)  
+[Bauanleitung Prototyp](Prototyp)  
+[Bauanleitung Technik](NOKOlino_Technik)  
+[Teil 1: Hauptplatine](1_NOKOlino_Platine)  
+[Teil 2: Stromversorgung](2_NOKOlino_Stromversorgung)  
+[Teil 3: Abschließende Arbeiten](3_Abschliessende_Arbeiten)  
+[Bauanleitung Monster](NOKOlino_Huelle)  
+[Fertig](Fertig)  
+[Mitmachen](Mitmachen)  
+[Feedback](Feedback)  
+[Danke](Danke)  
