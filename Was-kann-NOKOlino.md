@@ -5,6 +5,7 @@ NOKO steht für NOras und NiKOs Monster. NOKOlino ist also ein kleiner NOKO.
 
 ### Was kann NOKOlino?
 Wenn rumsitzen und ab und an einen Kommentar von sich geben ein Können ist, so kann NOKOlino das wirklich gut.  
+  
 **Bauchtaste**  
   
 ![NOKOlino Bauch](http://www.nikolairadke.de/NOKOlino/nokolino_bauch.png)  
