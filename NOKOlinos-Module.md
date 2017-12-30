@@ -40,4 +40,15 @@ Als netzunabhängige Stromversorgung dient ein Lithium-Polymer Akku mit 3,7V und
   
 Geladen wird NOKOlinos Akku über dieses Modul mit **5V, 1A**. Im Gegensatz zu NOKOs TP4056 hat dieses Modul einen Entladeschutz, der bei NOKO durch den Step-Up gewährleistet wird. Dieses Modul kostet aber ähnlich viel bzw. wenig. Sie sind ab **1€** zu haben. Aus China gibt es 10 für 2€... Beim Kauf auf die **6 Anschlüsse** achten!  
   
-**DIESE SEITE IST GERADE IN ARBEIT**
+### Micro-USB-Buchse
+  
+!![NOKOlino Ladebuchse](http://www.nikolairadke.de/NOKOlino/usb_buchse.png)  
+  
+Über diese Buchse wird NOKOlino aufgeladen. Die beiden Löcher dienen zur Zugentlastung der Anschlusskabel. Sie ist klein und kann seitlich in seinem Bein angebracht werden. So kann NOKOlinos ansonsten geringer Stromhunger mit einem handelsüblichen Handyladegerät mit Micro-USB-Kabel aufgeladen werden. Ab etwa **1€** ist sie zu haben.     
+  
+An dieser Buchse wird auch später der Schalter befestigt, um NOKOlino in den Schlaf zu schicken.
+  
+## Weiter...
+Das waren alle verwendeten Module. Erhältlich sind sie beim Elektronikhändler des Vertrauens oder allesamt bei einschlägigen Internet-Auktionshäusern.
+
+Auf der nächsten Seite sind alle elektronischen Bauteile, die verwendet werden, [aufgelistet](NOKOlinos-Bauteile-Liste).
