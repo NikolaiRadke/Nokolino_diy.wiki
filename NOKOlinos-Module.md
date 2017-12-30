@@ -21,7 +21,12 @@ Auch für dieses Wiki gilt: **Es sind keine Programmierkenntnisse nötig**. Die 
 Wie auch bei NOKO verrichtet im NOKOlino ein **JQ6500-16p** seinen Dienst. Allerdings handelt es sich hierbei um die 16P-Variante, also mit 16 statt mit 28 Pins, wie beim JQ6500-28p. Anstelle einer SD-Karte wird hier der modul-eigene Flashspeicher verwendet. 2 MByte sind nicht gerade überwältigend, aber um NOKOlinos Sprüche in guter Qualität wiederzugeben genau ausreichend.
 
 Bespielt wird das Modul unter Windows über eine attraktive chinesische Oberfläche, für Linux befindet sich ein Tool in diesem GitHub. Es ist auch in dieser Variante ein schreckliches Modul, da es kaum dokumentiert ist. Dafür hat es, im Gegensatz zu seinem großen Bruder, einen effizienten und auch funktionierenden Stromsparmodus.  
+  
+### Lautsprecher
+  
+![NOKO Lautsprecher](http://www.nikolairadke.de/NOKOlino/lautsprecher.png)
 
+Kein Modul im eigentlichen Sinn, aber dennoch sind sie essentielle Bestandteile, die sorgfältig ausgewählt wurden. Diese VISATON K20.40 **2W 8Ohm** Lautsprecher haben für ihre geringen Maße von **20x40x7,5mm** einen erstaunlich satten Klang und passen im Duett prima zum Verstärker. Bauform und Tiefe machen den Einbau in den NOKO besonders einfach. Preis pro Stück: **4,50€**, also **9€** für beide. Hab ich einfach mal ausgerechnet.
 
   
 
