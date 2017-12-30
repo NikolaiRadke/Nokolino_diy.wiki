@@ -7,3 +7,5 @@ Für den Zusammenbau werden folgende Dinge benötigt:
 * **1** kleine Klebeschelle
 * **2** kurze Kabelbinder  
 * Montageband  
+* Klebstoff  
+
