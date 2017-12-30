@@ -24,8 +24,14 @@ Bespielt wird das Modul unter Windows über eine attraktive chinesische Oberflä
   
 ### Lautsprecher
   
-![NOKO Lautsprecher](http://www.nikolairadke.de/NOKOlino/lautsprecher.png)
+![NOKOlino Lautsprecher](http://www.nikolairadke.de/NOKOlino/lautsprecher.png)
 
 Damit NOKOlino ordentlich Krach machen kann, wird ein VISATON K20.40 **2W 8Ohm** Lautsprecher verwendet. Er hat für seine geringen Maße von **20x40x7,5mm** einen erstaunlich satten Klang, Bauform und Tiefe machen den Einbau in den NOKOlino besonders einfach. Preis pro Stück: **4,50€**.
+  
+### Lademodul TP4056-Protect  
+
+![NOKOlino Lademodul](http://www.nikolairadke.de/NOKOlino/lademodul.png)  
+  
+Geladen wird NOKOlinos Akku über dieses Modul mit **5V, 1A**.
   
 **DIESE SEITE IST GERADE IN ARBEIT**
