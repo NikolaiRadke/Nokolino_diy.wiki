@@ -13,4 +13,15 @@ Ein Microcontroller aus dem Hause ATMEL, eng verwandt mit den **Arduinos**: Eben
 Programmiert wird auch der ATiny über die Arduino-IDE. Die muss jedoch erst noch entsprechend angepasst werden. Außerdem benötigt er zum Flashen einen Programmierer oder wie in diesem Wiki beschrieben einen **Arduino** (Uno, Nano,...)  
 
 Auch für dieses Wiki gilt: **Es sind keine Programmierkenntnisse nötig**. Die Kompilierung der NOKOlino-Software wird ausführlich auch für Programmierunkundige beschrieben.  
+  
+### MP3-Modul JQ6500  
+  
+![JQ6500](http://www.nikolairadke.de/NOKOlino/mp3modul.png)  
+  
+Wie auch bei NOKO verrichtet im NOKOlino ein JQ6500 seinen Dienst. Allerdings handelt es sich hierbei um die 16P-Variante, also mit 16 statt mit 28 Pins. Anstelle einer SD-Karte wird hier der moduleigene Flashspeicher verwendet. 2 MByte sind nicht gerade überwältigend, aber um NOKOlinos Sprüche in guter Qualität wiederzugeben genau ausreichend.
+
+Bespielt wird das Modul unter Windows über eine attraktive chinesische Oberfläche, für Linux befindet sich ein Tool in diesem GitHub. Es ist auch in dieser Variante ein schreckliches Modul, da es kaum dokumentiert ist. Dafür hat es, im Gegensatz zu seinem großen Bruder, einen effizienten und auch funktionierenden Stromsparmodus.  
+
+
+  
 
