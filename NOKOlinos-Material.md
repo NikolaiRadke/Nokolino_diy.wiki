@@ -8,4 +8,5 @@ Für den Zusammenbau werden folgende Dinge benötigt:
 * **2** kurze Kabelbinder  
 * Montageband  
 * Klebstoff  
+* Schaumgummi, ca. 1cm dick  
 
