@@ -13,6 +13,8 @@
   
 **1** Lochstreifenplatine 160x100mm, 2,54mm Rastermaß  
 **1** Schiebeschalter (2- oder 3-polig) mit Befestigungslöchern  
+**4** Taster  
+**4** Tastkappen  
 **+** Schaltlitze in diversen Farben, 0,22mm², ggf. starres Kabel für feste Brücken  
   
 ### Zum Flashen das ATtiny  
