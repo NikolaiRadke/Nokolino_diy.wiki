@@ -8,7 +8,7 @@ So wie sein großer Bruder NOKO spricht NOKOlino frech und fröhlich mit seiner 
 **Das Wiki ist in Arbeit. In ein paar Wochen sollte alles fertig sein.**  
   
 ### Voraussetzungen  
-NOKOlinos Bau nimmt etwa **Einen Tag** in Anspruch, das Nähen der Hülle ca. 4 Stunden. Programmierkenntnisse sind nicht erforderlich, allerdings sollte etwas Löterfahrung vorhanden sein. Für die Hülle sind Grundkenntnisse an der Nähmaschine und einfaches Sticken Voraussetzung. Ansonsten ist Geduld, wie bei den meisten DIY-Projekten, ein entscheidender Faktor. Teuer wird NOKOlino auch nicht: An Materialkosten fallen ungefähr **20€** an.  
+NOKOlinos Bau nimmt etwa **einen Tag** in Anspruch, das Nähen der Hülle ca. 2 Stunden. Programmierkenntnisse sind nicht erforderlich, allerdings sollte etwas Löterfahrung vorhanden sein. Für die Hülle sind Grundkenntnisse an der Nähmaschine und einfaches Sticken Voraussetzung. Ansonsten ist Geduld, wie bei den meisten DIY-Projekten, ein entscheidender Faktor. Teuer wird NOKOlino auch nicht: An Materialkosten fallen ungefähr **20€** an.  
   
 ### Über dieses Wiki
 In diesem Wiki soll Schritt für Schritt erklärt werden, wie jeder zu seinem (oder seiner?) persönlichen NOKOlino gelangt. Struktur und auch Texte ähneln dem NOKO-Wiki, zur Wiedererkennung, auf Bewährtheitsgründen und natürlich aus Tippfaulheit. Ahem. Zunächst einmal empfehle ich, alle relevanten Teile auf einem Steckbrett zusammenzusetzen und den ATtiny zu programmieren. Das sollte, sofern alles vorhanden ist, etwa eine halbe Stunde in Anspruch nehmen. So kann NOKOlino erst einmal ausführlich getestet und den eigenen Wünschen nach modifiziert werden.
