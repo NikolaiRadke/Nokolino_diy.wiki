@@ -11,8 +11,9 @@
   
 ### NOKOlino  
   
-1 Lochstreifenplatinen 160x100mm, 2,54mm Rastermaß  
-+ Schaltlitze in diversen Farben, 0,22mm², ggf. starres Kabel für feste Brücken  
+**1** Lochstreifenplatinen 160x100mm, 2,54mm Rastermaß  
+**1** Schiebeschalter (2- oder 3-polig) mit Befestigungslöchern  
+**+** Schaltlitze in diversen Farben, 0,22mm², ggf. starres Kabel für feste Brücken  
   
 ### Zum Flashen das ATtiny  
   
