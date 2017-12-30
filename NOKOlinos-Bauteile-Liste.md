@@ -19,6 +19,7 @@
   
 - Arduino (Uno, Nano,...)  
 - 1 Elko 10nF  
+- Steckbrett und Steckdrähte zum Verbinden  
 
 ### Und natürlich...
   
