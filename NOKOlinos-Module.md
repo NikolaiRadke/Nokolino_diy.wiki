@@ -30,7 +30,7 @@ Damit NOKOlino ordentlich Krach machen kann, wird ein VISATON K20.40 **2W 8Ohm**
   
 ### Lademodul TP4056-Protect  
 
-![NOKOlino Lademodul](http://www.nikolairadke.de/NOKOlino/lademodul.png)  
+![NOKOlino Lademodul](http://www.nikolairadke.de/NOKOlino/lademodul2.png)  
   
 Geladen wird NOKOlinos Akku über dieses Modul mit **5V, 1A**.
   
