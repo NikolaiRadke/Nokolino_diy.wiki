@@ -28,3 +28,6 @@
 ### Und natürlich...
   
 - Netzteil, 5V 1A mit Micro-USB-Kabel.
+  
+
+[Hier geht es weiter](NOKOlinos-Material).
