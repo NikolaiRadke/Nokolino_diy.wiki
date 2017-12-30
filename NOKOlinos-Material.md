@@ -8,12 +8,14 @@ Für den Zusammenbau werden folgende Dinge benötigt:
 * **2** kurze Kabelbinder  
 * Montageband  
 * Klebstoff  
+* Isolierband  
 * Schaumgummi, ca. 1cm dick  
 
 ## Material zum Nähen   
 ![NOKO Stoff](http://www.nikolairadke.de/NOKO/stoff.png)
 
-* Fleecestoff - ca. **20cm**, für NOKOlinos Hülle. Kann ruhig etwas derber sein.  
+* Fleecestoff - ca. **20cm**, für NOKOlinos Hülle. Kann ruhig etwas derber sein. 
+* dünner Filz - um das Innenleben einzuwickeln.   
 * Filzreste - für Augen, Nase, Mund, Zähne... was auch immer NOKOlino für "Deko" gekommen soll.  
 * Stickgarn - für NOKOlinos Mund.  
 * Passendes Nähgarn - um NOKOlinio zusammenzunähen.  
