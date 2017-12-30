@@ -14,7 +14,7 @@ Für den Zusammenbau werden folgende Dinge benötigt:
 * Schaumgummi, ca. 1cm dick  
 
 ## Material zum Nähen   
-![NOKO Stoff](http://www.nikolairadke.de/NOKO/stoff.png)
+![NOKOlino Material](http://www.nikolairadke.de/NOKOlino/material.png)
 
 * Fleecestoff - ca. **20cm**, für NOKOlinos Hülle. Kann ruhig etwas derber sein. 
 * dünner Filz - um das Innenleben einzuwickeln.   
