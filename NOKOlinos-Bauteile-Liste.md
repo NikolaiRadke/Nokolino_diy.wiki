@@ -12,9 +12,10 @@
 ### NOKOlino  
   
 **1** Lochstreifenplatine 160x100mm, 2,54mm Rastermaß  
+**1** Platine 160x100mm, unbedruckt  
 **1** IC-Sockel, 8-pohlig für den ATtiny  
 **1** Schiebeschalter (2- oder 3-polig) mit Befestigungslöchern  
-**4** Taster  
+**4** Taster mit langen Tasten   
 **4** Tastkappen  
 **+** Schaltlitze in diversen Farben, 0,22mm², ggf. starres Kabel für feste Brücken  
   
