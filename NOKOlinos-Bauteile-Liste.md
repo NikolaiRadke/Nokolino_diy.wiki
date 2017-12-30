@@ -19,6 +19,7 @@
 **4** Tastkappen  
   
 Alle diese Teile auf einem Haufen sollte dann so aussehen:  
+(**ACHTUNG:** Das Lademodul stimmt nicht!)  
   
 ![NOKOlino_Teile](http://www.nikolairadke.de/NOKOlino/teile.png)  
   
