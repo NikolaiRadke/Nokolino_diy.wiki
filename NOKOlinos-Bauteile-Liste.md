@@ -17,8 +17,7 @@
 **1** Schiebeschalter (2- oder 3-polig) mit Befestigungslöchern  
 **4** Taster mit langen Tasten   
 **4** Tastkappen  
-**+** Schaltlitze in diversen Farben, 0,22mm², ggf. starres Kabel für feste Brücken  
-
+  
 Alle diese Teile auf einem Haufen sollte dann so aussehen:  
   
 ![NOKOlino_Teile](http://www.nikolairadke.de/NOKOlino/teile.png)  
@@ -29,8 +28,9 @@ Alle diese Teile auf einem Haufen sollte dann so aussehen:
 - 1 Elko 10nF  
 - Steckbrett und Steckdrähte zum Verbinden  
 
-### Und natürlich...
+### Und natürlich...  
   
+- Schaltlitze in diversen Farben, 0,22mm², ggf. starres Kabel für feste Brücken  
 - Netzteil, 5V 1A mit Micro-USB-Kabel.
   
 
