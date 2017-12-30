@@ -32,12 +32,12 @@ Damit NOKOlino ordentlich Krach machen kann, wird ein VISATON K20.40 **2W 8Ohm**
   
 ![NOKOlino Akku](http://www.nikolairadke.de/NOKOlino/akku.png)  
   
-Als netzunabhängige Stromversorgung dient ein Lithium-Polymer Akku mit 3,7V und 1000mAh, damit sollte NOKOlino etwa **60 Stunden**  Stromnetz überstehen. Der verwendete Akku hat die Maße 48x30x9mm und verfügt über einen Überlastungsschutz. Zu haben ist er ab etwa **5,50€**  
+Als netzunabhängige Stromversorgung dient ein Lithium-Polymer Akku mit 3,7V und 1000mAh, damit sollte NOKOlino etwa **60 Stunden** ohne Stromnetz überstehen. Der verwendete Akku hat die Maße 48x30x9mm und verfügt über einen Überlastungsschutz. Zu haben ist er ab etwa **5,50€**  
   
 ### Lademodul TP4056-Protect  
 
 ![NOKOlino Lademodul](http://www.nikolairadke.de/NOKOlino/lademodul2.png)  
   
-Geladen wird NOKOlinos Akku über dieses Modul mit **5V, 1A**.
+Geladen wird NOKOlinos Akku über dieses Modul mit **5V, 1A**. Im Gegensatz zu NOKOs TP4056 hat dieses Modul einen Entladeschutz, der bei NOKO durch den Step-Up gewährleistet wird. Dieses Modul kostet aber ähnlich viel bzw. wenig. Sie sind ab **1€** zu haben. Aus China gibt es 10 für 2€... Beim Kauf auf die **6 Anschlüsse** achten!  
   
 **DIESE SEITE IST GERADE IN ARBEIT**
