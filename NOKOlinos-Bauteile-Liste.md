@@ -5,8 +5,14 @@
 - ATiny85 oder ATtiny45  
 - MP3-Modul JQ6500-16p  
 - Lautsprecher 8Ohm, rechteckig, ca. 20x40mm  
+- Akku 1000mAh, 48x30x9mm
+- Lademodul TP4056-Protect  
+- Micro-USB-Buchsenplatine  
   
-### NOKOlino
+### NOKOlino  
+  
+1 Lochstreifenplatinen 160x100mm, 2,54mm Rastermaß  
++ Schaltlitze in diversen Farben, 0,22mm², ggf. starres Kabel für feste Brücken  
   
 ### Zum Flashen das ATtiny  
   
