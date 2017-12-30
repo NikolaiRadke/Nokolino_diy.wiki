@@ -4,7 +4,7 @@ NOKOlino benötigt einige Module und elektronische sowie mechanische Teile, die 
 
 *Fotos: Nikolai Radke*
 
-### Attiny  
+### ATtiny  
   
 ![ATtiny](http://www.nikolairadke.de/NOKOlino/attiny.png)  
   
