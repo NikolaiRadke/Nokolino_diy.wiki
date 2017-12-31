@@ -49,5 +49,8 @@ Jetzt fehlt noch der entsprechende Sketch. Es liegen zwei Programme vor **NOKOli
   
 1. **NOKOlino.ino** öffnen.  
 2. Sketch Hochladen.  
-3. FERTIG!  
+  
+Das funktioniert natürlich auch mit jedem anderen Sketch. Wer mag kann sich jetzt an den ATMEL-Winzlingen austoben und z.B. einen mächtigen Blink-Sketch (mit entsprechender Hardware) ausprobieren. Ansonsten kann die Verbindung nun getrennt und der ATtiny entfernt werden. Den Aufbau sollte jeder ruhig noch eine Weile so belassen, um ggf. Anpassungen am Sketch vornehmen zu können.  
+  
+Als nächstes wird das MP3-Modul bespielt. Wie das geht, wird im [nächsten Kapitel](MP3s-aufspielen) beschrieben.
 
