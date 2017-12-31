@@ -6,10 +6,18 @@ Wer sich nicht auskennt und keinen entsprechenden Programmer zur Hand hat, dem s
 
 ### Arduino-IDE  
   
-Zunächst muss die ATtiny-Unterstützung installiert werden. Dazu muss unter ``` Datei > Voreinstellungen ``` im Feld ``` Zusätzliche Bordverwalter-URLs ``` folgende URL eingetragen werden:
+Zunächst muss die ATtiny-Unterstützung installiert werden.  
+  
+1. Unter ``` Datei > Voreinstellungen ``` im Feld ``` Zusätzliche Bordverwalter-URLs ``` folgende URL eingetragen werden:
   
 ``` https://raw.githubusercontent.com/damellis/attiny/ide-1.6.x-boards-manager/package_damellis_attiny_index.json ```  
-Mit *OK* bestätigen und anschließend im Menü ``` Werkzeuge > Board > Boardverwalter... ``` den Boardverwalter starten.
+  
+2. Mit *OK* bestätigen.  
+3. IDE neu starten.  
+4. Im Menü ``` Werkzeuge > Board > Boardverwalter... ``` den Boardverwalter starten.  
+5. ``` attiny by David A. Mellis ``` auswählen und auf ``` Installieren ``` klicken.  
+
+Nun ist die ATtiny-Unterstützung installiert. Jetzt muss der zweite Arduino vorbereitet werden.  
  
 ![ATTINY-ARDUINO](http://www.nikolairadke.de/NOKOlino/attiny_steckplatine2.png)  
 
