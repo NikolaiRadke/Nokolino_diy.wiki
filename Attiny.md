@@ -32,9 +32,22 @@ Verbindung trennen und den Arduino wie folgt mit dem ATtiny verbinden, dabei den
 
 ### Bootloader flashen  
   
-Der ATtiny benötigt einen Bootloader, um starten zu können. Dabei wird auch die Frequenz festgelegt. NOKOlinos ATtiny läuft mit 8Mhz und dem internen Taktgeber.  
+Der ATtiny benötigt einen Bootloader, um starten zu können. Dabei wird auch die Frequenz festgelegt. NOKOlinos ATtiny läuft mit 8 Mhz und dem internen Taktgeber.  
 
 1. Den Arduino wieder mit dem PC verbinden. Unter ``` Werkzeuge > Port ``` ggf. wieder den verbundenen Port anpassen.
-2. Unter ``` Werkzeuge > Board > Arduino/Genuino UNO ``` einstellen.
-3. Unter ``` Werkzeuge > Programmer > Arduino as ISP ``` einstellen.
-4. Unter ``` Werkzeuge > Bootloader brennen ``` starten.
+2. Unter ``` Werkzeuge > Programmer > Arduino as ISP ``` einstellen.  
+3. Unter ``` Werkzeuge > Board > ATtiny ``` einstellen.
+4. Unter ``` Werkzeuge > Prozessor ``` nun ``` ATtiny85 ``` bzw. ``` ARtiny45 ``` auswählen.  
+5. Unter ``` Werkzeuge > Clock > 8 MHz (internal) ``` auswählen.  
+4. Unter ``` Werkzeuge > Bootloader brennen ``` starten.  
+  
+Nach einigen Sekunden ist Bootloader gebrannt und der ATtiny kann mit eigenen Sketchen bespielt werden.  
+
+### NOKOlino-Firmware flashen
+
+Jetzt fehlt noch der entsprechende Sketch. Es liegen zwei Programme vor **NOKOlino.ino** und **NOKOlino_easy.ino**. NOKOlino_easy.ino dient zu Lernzwecken, um NOKOlinos Programmablauf besser nachvollziehen zu können. Die eigentliche und umfangreichere Software ist jedoch NOKOlino.ino und soll jetzt installiert werden:
+  
+1. **NOKOlino.ino** öffnen.  
+2. Sketch Hochladen.  
+3. FERTIG!  
+
