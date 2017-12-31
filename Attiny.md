@@ -8,8 +8,7 @@ Wer sich nicht auskennt und keinen entsprechenden Programmer zur Hand hat, dem s
   
 Zunächst muss die ATtiny-Unterstützung installiert werden. Dazu muss unter ``` Datei > Voreinstellungen ``` im Feld ``` Zusätzliche Bordverwalter-URLs ``` folgende URL eingetragen werden:
   
-``` https://raw.githubusercontent.com/damellis/attiny/ide-1.6.x-boards-manager
-/package_damellis_attiny_index.json ```  
+``` https://raw.githubusercontent.com/damellis/attiny/ide-1.6.x-boards-manager/package_damellis_attiny_index.json ```  
  
 ![ATTINY-ARDUINO](http://www.nikolairadke.de/NOKOlino/attiny_steckplatine2.png)  
 
