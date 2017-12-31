@@ -17,14 +17,25 @@ Zunächst muss die ATtiny-Unterstützung installiert werden.
 4. Im Menü ``` Werkzeuge > Board > Boardverwalter... ``` den Boardverwalter starten.  
 5. ``` attiny by David A. Mellis ``` auswählen und auf ``` Installieren ``` klicken.  
 
-Nun ist die ATtiny-Unterstützung installiert. Jetzt muss der zweite Arduino vorbereitet werden.  
+Nun ist die ATtiny-Unterstützung installiert. Jetzt muss der Arduino vorbereitet werden.  
+
+### Arduino  
  
+1. Den Arduino (UNO, Nano,...) mit dem PC verbinden.
+2. Unter ``` Datei > Beispiele > ArduinoISP > ArduinoISP ``` öffnen und mit ``` Sketch > Hochladen ``` auf den Arduino laden.
+  
+### ATtiny und Arduino verbinden
+
+Verbindung trennen und den Arduino wie folgt mit dem ATtiny verbinden, dabei den **Elko** nicht vergessen: 
+  
 ![ATTINY-ARDUINO](http://www.nikolairadke.de/NOKOlino/attiny_steckplatine2.png)  
 
-1. Den UNO mit dem PC verbinden und die IDE starten.
-2. Unter ``` Datei > Beispiele > ArduinoISP > ArduinoISP ``` öffnen und mit ``` Sketch > Hochladen ``` auf den UNO laden.
-3. Verbindung trennen und den UNO wie folgt mit dem Nano verbinden, dabei den **Elko** nicht vergessen: ![UNO-NANO](http://www.nikolairadke.de/NOKO/bootloader.png)
-4. Den UNO wieder mit dem PC verbinden. Unter ``` Werkzeuge > Port ``` ggf. wieder den verbundenen Port anpassen.
-5. Unter ``` Werkzeuge > Board > Arduino/Genuino UNO ``` einstellen.
-6. Unter ``` Werkzeuge > Programmer > Arduino as ISP ``` einstellen.
-7. Unter ``` Werkzeuge > Bootloader brennen ``` starten.
+
+### Bootloader flashen  
+  
+Der ATtiny benötigt einen Bootloader, um starten zu können. Dabei wird auch die Frequenz festgelegt. NOKOlinos ATtiny läuft mit 8Mhz und dem internen Taktgeber.  
+
+1. Den Arduino wieder mit dem PC verbinden. Unter ``` Werkzeuge > Port ``` ggf. wieder den verbundenen Port anpassen.
+2. Unter ``` Werkzeuge > Board > Arduino/Genuino UNO ``` einstellen.
+3. Unter ``` Werkzeuge > Programmer > Arduino as ISP ``` einstellen.
+4. Unter ``` Werkzeuge > Bootloader brennen ``` starten.
