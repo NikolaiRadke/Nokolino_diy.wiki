@@ -4,7 +4,7 @@ NOKOlinos Hirn, ein **ATtiny85** oder der (unwesentlich) preisgünstigere **ATti
 
 Wer sich nicht auskennt und keinen entsprechenden Programmer zur Hand hat, dem sei hier geholfen: Der ATtiny lässt sich über seine **ICSP**-Schnittstelle (In-Circuit Serial Programming) mit Hilfe eines **Arduinos**, **Arduino-IDE** und eines **10nF-Elkos** leicht programmieren.
 
-### Arduino-IDE  
+### Arduino-IDE vorbereiten  
   
 Zunächst muss die ATtiny-Unterstützung installiert werden.  
   
@@ -19,7 +19,7 @@ Zunächst muss die ATtiny-Unterstützung installiert werden.
 
 Nun ist die ATtiny-Unterstützung installiert. Jetzt muss der Arduino vorbereitet werden.  
 
-### Arduino  
+### Arduino vorbereiten  
  
 1. Den Arduino (UNO, Nano,...) mit dem PC verbinden.
 2. Unter ``` Datei > Beispiele > ArduinoISP > ArduinoISP ``` öffnen und mit ``` Sketch > Hochladen ``` auf den Arduino laden.
@@ -29,7 +29,6 @@ Nun ist die ATtiny-Unterstützung installiert. Jetzt muss der Arduino vorbereite
 Verbindung trennen und den Arduino wie folgt mit dem ATtiny verbinden, dabei den **Elko** nicht vergessen: 
   
 ![ATTINY-ARDUINO](http://www.nikolairadke.de/NOKOlino/attiny_steckplatine2.png)  
-
 
 ### Bootloader flashen  
   
