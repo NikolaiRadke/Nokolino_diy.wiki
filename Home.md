@@ -15,8 +15,8 @@ In diesem Wiki soll Schritt für Schritt erklärt werden, wie jeder zu seinem (o
 
 ### Benötigte Software:
 * Linux oder Windows (Mac kann mangels Mac nicht getestet werden)  
-* Arduino IDE 1.6.6 oder neuer (Empfohlen: 1.8.2) 
-* AVR Boards 1.6.9 oder neuer (Empfohlen: 1.6.18)
+* Arduino IDE 1.6.6 oder neuer 
+* AVR Boards 1.6.9 oder neuer 
 * attiny Boards 1.0.2 von David A. Mellis  
 
 ## Inhalt
