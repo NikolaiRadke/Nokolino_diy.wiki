@@ -1,4 +1,4 @@
-# Der ATTiny
+# Der ATtiny
 
 NOKOlinos Hirn, ein **ATtiny85** oder der (unwesentlich) preisgünstigere **ATtiny45**, muss natürlich vorher mit der Software beschrieben werden.  
 
