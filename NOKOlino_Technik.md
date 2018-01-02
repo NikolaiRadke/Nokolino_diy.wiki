@@ -10,8 +10,8 @@ Spätestens bei den ersten Lötarbeiten ist es sinnvoll, den Schaltplan zur Hand
   
 [Schaltplan NOKOlino](https://github.com/NikolaiRadke/NOKOlino/tree/master/schematics/NOKOlino.png)  
 
-Auf geht's!  
-Teil 1: Hauptplatine](https://github.com/NikolaiRadke/NOKOlino/wiki/1_NOKOlino_Platine)  
+Lötkolben heiß? Kaffee fertig? Auf geht's!  
+[Teil 1: Hauptplatine](https://github.com/NikolaiRadke/NOKOlino/wiki/1_NOKOlino_Platine)  
 
 
 
