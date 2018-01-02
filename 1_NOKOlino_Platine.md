@@ -14,3 +14,10 @@ Als nächstes werden die **Unterbrechungen** auf den Streifen gemacht sowie komm
   
 ![NOKOlino Unterbrechungen](http://www.nikolairadke.de/NOKOlino/NOKOlino_mitte_roh_wiki.png)  
 
+### Teile auflöten
+
+Nun geht es um die Wurst!
+
+![NOKOlino Hauptplatine](http://www.nikolairadke.de/NOKOlino/NOKOlino_mitte_wiki.png)  
+
+
