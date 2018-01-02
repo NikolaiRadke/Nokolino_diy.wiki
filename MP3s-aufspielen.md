@@ -30,3 +30,4 @@ Für Linux gibt es im Verzeichnis [linux_uploader](https://github.com/NikolaiRad
 ### Mac
 Das konnte ich mangels Hardware leider noch nicht testen, sollte aber wie unter **Linux** ablaufen
 
+Nun wird ein Prototyp erstellt, um NOKOlino auszuprobieren! [Endlich!](https://github.com/NikolaiRadke/NOKOlino/wiki/Prototyp)  
