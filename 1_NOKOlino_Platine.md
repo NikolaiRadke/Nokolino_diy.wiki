@@ -16,8 +16,12 @@ Als nächstes werden die **Unterbrechungen** auf den Streifen gemacht sowie komm
 
 ### Teile auflöten
 
-Nun geht es um die Wurst! Die Bauteile werden auf der Platine angebracht und die Verbindungen angelötet. 
+Nun geht es um die Wurst! Die Bauteile werden auf die Platine gelötet und die Verbindungen angelötet. 
 
-![NOKOlino Hauptplatine](http://www.nikolairadke.de/NOKOlino/NOKOlino_mitte_wiki.png)  
+![NOKOlino Hauptplatine Schema](http://www.nikolairadke.de/NOKOlino/NOKOlino_mitte_wiki.png)  
+  
+Nun wird der **Lautsprecher** auf die obere Platine geschraubt und an **VIN** und **GND** Kabel zum Testen angebracht. Am Ende sollte das ganze etwa so aussehen:  
 
+![NOKOlino Mittlere Platine](http://www.nikolairadke.de/NOKOlino/mittlere_platine.png)  
+  
 
