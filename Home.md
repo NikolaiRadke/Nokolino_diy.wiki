@@ -5,7 +5,7 @@ So wie sein großer Bruder NOKO spricht NOKOlino frech und fröhlich mit seiner 
 
 ![NOKOlino stilisiert](http://www.nikolairadke.de/NOKOlino/nokolino2.png)
 
-**Das Wiki ist in Arbeit. In ein paar Wochen sollte alles fertig sein.**  
+**Das Wiki ist in Arbeit. In ein paar Tagen sollte alles fertig sein.**  
   
 ### Voraussetzungen  
 NOKOlinos Bau nimmt etwa **einen Tag** in Anspruch, das Nähen der Hülle ca. 2 Stunden. Programmierkenntnisse sind nicht erforderlich, allerdings sollte etwas Löterfahrung vorhanden sein. Für die Hülle sind Grundkenntnisse an der Nähmaschine und einfaches Sticken Voraussetzung. Ansonsten ist Geduld, wie bei den meisten DIY-Projekten, ein entscheidender Faktor. Teuer wird NOKOlino auch nicht: An Materialkosten fallen ungefähr **20€** an.  
