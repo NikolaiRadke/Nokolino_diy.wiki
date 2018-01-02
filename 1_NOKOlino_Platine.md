@@ -10,7 +10,7 @@ Zunächst werden die Platinen vorbereitet. Dazu werden die drei Einzelplatinen a
 
 Die Ecken sollten mit einer Feile schön abgerundet werden, um sich nicht beim bauen blutig zu machen. Wenn alles fertig ist, werden die Platinen noch nachbearbeitet.  
   
-Als nächstes werden die **Unterbrechungen** auf den Streifen gemacht sowie kommene **GND** und **VIN** markiert:  
+Als nächstes werden die **Unterbrechungen** auf den Streifen gemacht sowie kommende **GND** und **VIN** markiert:  
   
 ![NOKOlino Unterbrechungen](http://www.nikolairadke.de/NOKOlino/NOKOlino_mitte_roh_wiki.png)  
 
@@ -20,8 +20,8 @@ Nun geht es um die Wurst! Die Bauteile werden auf die Platine gelötet und die V
 
 ![NOKOlino Hauptplatine Schema](http://www.nikolairadke.de/NOKOlino/NOKOlino_mitte_wiki.png)  
   
-Nun wird der **Lautsprecher** mit den beiden **M3 Schrauben** samt Muttern auf die obere Platine geschraubt und an **VIN** und **GND** Kabel zum Testen angebracht. Am Ende sollte das ganze etwa so aussehen:  
+Jetzt wird der **Lautsprecher** mit den beiden **M3 Schrauben** samt Muttern auf die obere Platine geschraubt und an **VIN** und **GND** Kabel zum Testen angebracht. Am Ende sollte das ganze etwa so aussehen:  
 
 ![NOKOlino Mittlere Platine](http://www.nikolairadke.de/NOKOlino/mittlere_platine.png)  
   
-
+Es ist Zeit, die Schaltung zu testen. Einfach eine Spannung von **3,6-5V** an die **VIN**- und **GND**-Kabel anlegen, kurz warten und die Tasten drücken. 
