@@ -25,3 +25,6 @@ Jetzt wird der **Lautsprecher** mit den beiden **M3-Schrauben** samt Muttern auf
 ![NOKOlino Mittlere Platine](http://www.nikolairadke.de/NOKOlino/mittlere_platine.png)  
   
 Es ist Zeit, die Schaltung zu testen. Einfach eine Spannung von **3,6-5V** an die **VIN**- und **GND**-Kabel anlegen, kurz warten und die Tasten drücken. 
+  
+### Und weiter
+Funktioniert? Prima. Dann soll NOKOlino nun eine eigene Spannungsversorgung bekommen. Das passiert in [Teil 2: Stomversorgung](2_NOKOlino_Stromversorgung).
