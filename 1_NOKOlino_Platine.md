@@ -10,7 +10,7 @@ Zunächst werden die Platinen vorbereitet. Dazu werden die drei Einzelplatinen a
 
 Die Ecken sollten mit einer Feile schön abgerundet werden, um sich nicht beim bauen blutig zu machen. Wenn alles fertig ist, werden die Platinen noch nachbearbeitet.  
   
-Als nächstes werden die **Unterbrechungen** auf den Streifen gemacht:  
+Als nächstes werden die **Unterbrechungen** auf den Streifen gemacht sowie kommene **GND** und **VIN** markiert:  
   
 ![NOKOlino Unterbrechungen](http://www.nikolairadke.de/NOKOlino/NOKOlino_mitte_roh_wiki.png)  
 
