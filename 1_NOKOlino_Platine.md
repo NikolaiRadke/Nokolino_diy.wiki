@@ -5,5 +5,12 @@ Auf die Hauptplatine bzw. die mittlere Platine werden der **Sockel** für den AT
 ### Vorbereitungen  
   
 Zunächst werden die Platinen vorbereitet. Dazu werden die drei Einzelplatinen ausgesägt:
-* **1x** 6,2x5,9cm (=19x23 Löcher) Streifenplatine für die **Mitte**
+* **1x** 6,2x5,9cm (=19x23 Löcher) Streifenplatine für die **Mitte** - siehe unten
 * **2x** 6,2x5,9cm für **oben** und **unten**
+
+Die Ecken sollten mit einer Feile schön abgerundet werden, um sich nicht beim bauen blutig zu machen. Wenn alles fertig ist, werden die Platinen noch nachbearbeitet.  
+  
+Als nächstes werden die **Unterbrechungen** auf den Streifen gemacht:  
+  
+![NOKOlino Unterbrechungen](http://www.nikolairadke.de/NOKOlino_mitte_roh_wiki.png)  
+
