@@ -11,6 +11,12 @@ Hier ergibt sich eine Besonderheit: Sobald NOKO eingesteckt wird, öffnet das MP
 4. Ersten Tabulator anwählen.  
 5. Den Knopf drücken.  
   
+  
+Nun werden die Dateien hochgeladen, was anhand eines Fortschrittsbalkens extrem eindrucksvoll dargestellt wird.
+Anschließend kann das Fenster geschlossen werden. Fertig.
+  
+[James Sleeman](https://github.com/sleemanj) hat ein [kurzes Video](http://sparks.gogo.co.nz/jq6500/index.html) erstellt, um den chinesischen Kopiervorgang zu veranschaulichen.
+  
 ### Linux  
   
 Für Linux gibt es im Verzeichnis [linux_uploader](https://github.com/NikolaiRadke/NOKOlino/tree/master/linux_uploader) ein praktisches **Kommandozeilen-Tool**. Das ist bereits vorkompilliert (64 Bit).
@@ -23,8 +29,4 @@ Für Linux gibt es im Verzeichnis [linux_uploader](https://github.com/NikolaiRad
 
 ### Mac
 Das konnte ich mangels Hardware leider noch nicht testen, sollte aber wie unter **Linux** ablaufen
-  
-Nun werden die Dateien hochgeladen, was anhand eines Fortschrittsbalkens extrem eindrucksvoll dargestellt wird.
-Anschließend kann das Fenster geschlossen werden. Fertig.
-  
-[James Sleeman](https://github.com/sleemanj) hat ein [kurzes Video](http://sparks.gogo.co.nz/jq6500/index.html) erstellt, um den chinesischen Kopiervorgang zu veranschaulichen.
+
