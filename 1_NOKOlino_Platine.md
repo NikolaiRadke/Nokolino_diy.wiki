@@ -16,7 +16,7 @@ Als nächstes werden die **Unterbrechungen** auf den Streifen gemacht sowie komm
 
 ### Teile auflöten
 
-Nun geht es um die Wurst!
+Nun geht es um die Wurst! Die Bauteile werden auf der Platine angebracht und die Verbindungen angelötet. 
 
 ![NOKOlino Hauptplatine](http://www.nikolairadke.de/NOKOlino/NOKOlino_mitte_wiki.png)  
 
