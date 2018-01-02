@@ -11,8 +11,8 @@
   
 ### NOKOlino  
   
-**1** Lochstreifenplatine 160x100mm, 2,54mm Rastermaß für zwei 6,2x5,9cm-Platinen  
-**1** Platine 160x100mm, unbedruckt für eine 6,2x5,9-Platine  
+**1** Lochstreifenplatine 160x100mm, 2,54mm Rastermaß für eine 6,2x5,9cm-Platine
+**1** Platine 160x100mm, unbedruckt für zwei 6,2x5,9-Platinen  
 **1** IC-Sockel, 8-pohlig für den ATtiny  
 **1** Schiebeschalter (2- oder 3-polig) mit Befestigungslöchern  
 **4** Taster mit langen Tasten   
