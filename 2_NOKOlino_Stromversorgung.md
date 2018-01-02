@@ -25,6 +25,10 @@ Wie auf dem Foto werden die Kabel zur Zugentlastung von oben und von unten durch
 ### Untere Platine  
 
 Der **Akku** und das **Lademodul** werden mit **Montageband** auf die Platine geklebt, ebenso die (wie praktisch) selbstklebende **Klebeschelle**:
+
+![NOKOlino Untere Platine](http://www.nikolairadke.de/NOKOlino/nokolino_untere_platine.png)  
+ 
+
   
 
   
