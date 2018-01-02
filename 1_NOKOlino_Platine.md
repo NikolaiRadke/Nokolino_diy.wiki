@@ -20,7 +20,7 @@ Nun geht es um die Wurst! Die **Bauteile** werden auf die Platine gelötet, der 
 
 ![NOKOlino Hauptplatine Schema](http://www.nikolairadke.de/NOKOlino/NOKOlino_mitte_wiki.png)  
   
-Jetzt wird der **Lautsprecher** mit den beiden **M3 Schrauben** samt Muttern auf die obere Platine geschraubt und an **VIN** und **GND** Kabel zum Testen angebracht. Am Ende sollte das ganze etwa so aussehen:  
+Jetzt wird der **Lautsprecher** mit den beiden **M3-Schrauben** samt Muttern auf die obere Platine geschraubt und an **VIN** und **GND** Kabel zum Testen angebracht. Am Ende sollte das ganze etwa so aussehen:  
 
 ![NOKOlino Mittlere Platine](http://www.nikolairadke.de/NOKOlino/mittlere_platine.png)  
   
