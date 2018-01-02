@@ -17,11 +17,18 @@ Wie auf dem Bild werden **IN+, IN-, OUT+** und ein **weiteres Kabel** (auch 10 c
 ### USB-Port und Schalter  
 
 Diese Kombination wird NOKOlinos Schnittstelle zur Außenwelt. Zuerst soll der Schalter auf die Rückseite der USB-Platine mit dem **Klebstoff** geklebt werden. Aufpassen, dass kein Klebstoff in den Port kommt! Dazu ist es hilfreich, einfach ein Micro-USB-Kabel einzustecken.  
+  
+![NOKOlino USB Port und Schalter](http://www.nikolairadke.de/NOKOlino/nokolino_usb_port.png)  
+  
+Wie auf dem Foto werden die Kabel zur Zugentlastung von oben und von unten durch die Montagelöcher geführt und an den entsprechenden Stellen angelötet: **IN+** und **IN-** an **VIN** und **GND** an der USB-Platine, **OUT+** und das vorher durch die Kabelschelle geführte **vierte Kabel** an den **mittleren** und einen der **äußeren** Pole des Schalters. Die Anordung ist egal. Nun werden alle vier Kabel leicht ineinander verdreht. Der Abstand zwischen Port und Kabel sollte etwa *5-6cm* betragen, die Kabel müssen also vorher Entsprechend gekürzt werden.  
 
-Wie auf dem Foto unten werden die Kabel zur Zugentlastung von oben und von unten durch die Montagelöcher geführt und an den entsprechenden Stellen angelötet: **IN+** und **IN-** an **VIN** und **GND** an der USB-Platine, **OUT+** und das vorher durch die Kabelschelle geführte **vierte Kabel** an den **mittleren** und einen der **äußeren** Pole des Schalters. Die Anordung ist egal. Nun werden alle vier Kabel leicht ineinander verdreht. Der Abstand zwischen Port und Kabel sollte etwa *5-6cm* betragen, die Kabel müssen also vorher Entsprechend gekürzt werden.
+### Untere Platine  
+
+Der **Akku** und das **Lademodul** werden mit **Montageband** auf die Platine geklebt, ebenso die (wie praktisch) selbstklebende **Klebeschelle**:
+  
+
+  
 
  
-
-![NOKOlino USB Port und Schalter](http://www.nikolairadke.de/NOKOlino/nokolino_usb_port.png)  
 
  
