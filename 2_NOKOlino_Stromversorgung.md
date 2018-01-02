@@ -12,7 +12,13 @@ Die Kabel zum **Akku** werden stark gekürzt und an **B+** und **B-** gelötet. 
 
 Nun werden noch vier weitere Kabel an **IN+**, **IN-** für den Ladestrom und **OUT+** und **OUT-** für NOKOlinos Betriebsstrom angebracht, ruhig etwas länger (10 cm), die Kabel werden gleich gekürzt.  
 
-Wie auf dem Bild werden **IN+, IN-, OUT+** und ein **weiteres Kabel** (auch 10 cm) durch die **Klebeschelle** geführt und mit zwei **Kabelbindern** als Zugentlastung abgebunden. **OUT-** bleibt zunächst aussen vor.  
+Wie auf dem Bild werden **IN+, IN-, OUT+** und ein **weiteres Kabel** (auch 10 cm) durch die **Klebeschelle** geführt und mit zwei **Kabelbindern** als Zugentlastung abgebunden. **OUT-** bleibt zunächst außen vor.  
+
+### USB-Port und Schalter  
+
+Diese Kombination wird NOKOlinos Schnittstelle zur Außenwelt. Zuerst soll der Schalter auf die Rückseite der USB-Platine mit dem **Klebstoff** geklebt werden. Aufpassen, dass kein Klebstoff in den Port kommt! Dazu ist es hilfreich, einfach ein Micro-USB-Kabel einzustecken.  
+
+
 
 ![NOKOlino USB Port und Schalter](http://www.nikolairadke.de/NOKOlino/nokolino_usb_port.png)  
 
