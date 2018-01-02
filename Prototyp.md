@@ -1,6 +1,6 @@
 # Bauanleitung Prototyp
 
-Bevor es ans Löten geht, ist es doch sinnvoll, erst einmal einen Prototypen zu bauen, um den ATtiny zu programmieren, das MP3-Modul zu bespielen und zu testen und natürlich um sich von den mannigfaltigen Möglichkeiten eines NOKOlinos zum Weiterbauen zu ermutigen.  
+Bevor es ans Löten geht, ist es doch sinnvoll, erst einmal einen Prototypen zu bauen, um den programmierten ATtiny zu und das bespielte MP3-Modul zu testen und natürlich um sich von den mannigfaltigen Möglichkeiten eines NOKOlinos zum Weiterbauen zu ermutigen.  
 
 Für den Prototyp werden, neben dem obligatorischen Steckbrett samt Kabeln bzw. Steckbrücken folgende Komponenten benötigt:  
 
@@ -21,7 +21,7 @@ Das MP3-Modul wird nun mit dem ATTiny verbunden. Im Wesentlichen sind das zwei L
 
 ### Button 
 
-Mit dem Knopf wird NOKOlinos Bauch gekitztelt. Später werden es vier Buttons sein. Der Button wird auf der einen Seite mit **D2** (Pin 7) und auf der anderen Seite mit **GND** verbunden.  
+Mit dem Knopf wird NOKOlinos Bauch gekitzelt. Später werden es vier Buttons sein. Der Button wird auf der einen Seite mit **D2** (Pin 7) und auf der anderen Seite mit **GND** verbunden.  
 
 ### Lautsprecher
 
@@ -40,5 +40,5 @@ Nach einiger Zeit sollte sich NOKOlino auch von alleine melden. Fällt die Spann
 
 ## Fertig.  
 
-Naja, fast. Nun muss NOKOlino noch alltagstauglich gemacht werden. Wie das geht wird in den nächsten Kapiteln beschrieben.
+Naja, fast. Nun muss NOKOlino noch alltagstauglich gemacht werden. Wie das geht wird in den nächsten Kapiteln beschrieben, beginnend mit der technischen [Bauanleitung](https://github.com/NikolaiRadke/NOKOlino/wiki/NOKOlino_Technik)  
 
