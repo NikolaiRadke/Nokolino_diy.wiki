@@ -18,7 +18,7 @@ Wie auf dem Bild werden **IN+, IN-, OUT+** und ein **weiteres Kabel** (auch 10 c
 
 Diese Kombination wird NOKOlinos Schnittstelle zur Außenwelt. Zuerst soll der Schalter auf die Rückseite der USB-Platine mit dem **Klebstoff** geklebt werden. Aufpassen, dass kein Klebstoff in den Port kommt! Dazu ist es hilfreich, einfach ein Micro-USB-Kabel einzustecken.  
 
-
+Wie auf dem Foto unten werden die Kabel zur Zugentlastung von oben und von unten durch die Montagelöcher geführt und an den entsprechenden Stellen angelötet: **IN+** und **IN-** an **VIN** und **GND** an der USB-Platine, **OUT+**
 
 ![NOKOlino USB Port und Schalter](http://www.nikolairadke.de/NOKOlino/nokolino_usb_port.png)  
 
