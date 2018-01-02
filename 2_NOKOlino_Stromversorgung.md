@@ -14,4 +14,6 @@ Nun werden noch vier weitere Kabel an **IN+**, **IN-** für den Ladestrom und **
 
 Wie auf dem Bild werden **IN+, IN-, OUT+** und ein **weiteres Kabel** (auch 10 cm) durch die **Klebeschelle** geführt und mit zwei **Kabelbindern** als Zugentlastung abgebunden. **OUT-** bleibt zunächst aussen vor.  
 
+![NOKOlino USB Port und Schalter](http://www.nikolairadke.de/NOKOlino/nokolino_usb_port.png)  
+
  
