@@ -12,6 +12,6 @@ Die Kabel zum **Akku** werden stark gekürzt und an **B+** und **B-** gelötet. 
 
 Nun werden noch vier weitere Kabel an **IN+**, **IN-** für den Ladestrom und **OUT+** und **OUT-* für NOKOlinos Betriebsstrom angebracht, ruhig etwas länger (10 cm), die Kabel werden gleich gekürzt.  
 
-Wie auf dem Bild werden **IN+, IN., OUT+** und ein **weiteres Kabel** (auch 10 cm) durch die Klebeschelle geführt und mit zwei Kabelbindern als Zugentlastung abgebunden. **OUT-** bleibt zunächst aussen vor.  
+Wie auf dem Bild werden **IN+, IN-, OUT+** und ein **weiteres Kabel** (auch 10 cm) durch die Klebeschelle geführt und mit zwei Kabelbindern als Zugentlastung abgebunden. **OUT-** bleibt zunächst aussen vor.  
 
  
