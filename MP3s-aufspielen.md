@@ -19,7 +19,7 @@ Anschließend kann das Fenster geschlossen werden. Fertig.
   
 ### Linux  
   
-Für Linux gibt es im Verzeichnis [linux_uploader](https://github.com/NikolaiRadke/NOKOlino/tree/master/linux_uploader) ein praktisches **Kommandozeilen-Tool**. Das ist bereits vorkompilliert (64 Bit).
+Für Linux gibt es im Verzeichnis [linux_uploader](https://github.com/NikolaiRadke/NOKOlino/tree/master/linux_uploader) ein praktisches **Kommandozeilen-Tool** von [Max Reinhard](https://chiselapp.com/user/rmax/repository/jq6500/info/c1573d3e82fb9bb3) und liegt bereits kompilliert (64 Bit) vor.
   
 1. Testen, ob ``` ./JQ6500 ``` läuft.  
 2. Wenn nicht, muss es selbst kompilliert werden. Dazu einfach ``` make ``` eingeben. 
