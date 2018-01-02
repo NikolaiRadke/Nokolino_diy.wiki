@@ -2,8 +2,11 @@
   
 NOKOlino stillt seinen Hunger mit einem **1000mAh-Akku**, der über ein **Lademodul** aufgeladen wird. Akku und Modul sollten ensprechende Überlade- und Überlastungsschutzschaltungen haben! Ein Step-Up, wie bei NOKO brauch NOKOlino nicht. Der Akku liefert über ca. 60 Stunden eine Spannung von 4,2 bis 2,5V, bevor die Schaltung ihn abriegelt. Der ATtiny läuft bereits ab 1,8V und das MP3-Modul verweigert erst ab 3,3V seinen Dienst. Von dort bis 2,5V sind es nur einige Minuten, daher warnt NOKOlino etwa eine Stunde vorher, bei 3,5V, mit einem *Piep*.  
 
-Zunächst 
+### Lademodul
+
+Akku und Lademodul werden auf der **unteren Platine** angebracht, von dort werden Kabel zum USB-Port und Schalter gelegt. Zunächst werden die Kabel an das **Lademodul** angelötet.
 
 ![Verkabelung Lademodul](http://www.nikolairadke.de/NOKOlino/nokolino_lademodul.png)  
 
+Die Kabel zum **Akku** werden stark gekürzt und an **B+** und **B-** gelötet. Sollten sich am Akku zwei Anschlüsse befinden, so werden nur die Kabel des **roten** Steckers verwendet. Der andere Anschluss kann gekappt und mit Klebstoff oder Schrumpfschlauch verschlossen werden.  
 
