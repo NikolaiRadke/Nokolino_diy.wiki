@@ -12,5 +12,5 @@ Die Ecken sollten mit einer Feile schön abgerundet werden, um sich nicht beim b
   
 Als nächstes werden die **Unterbrechungen** auf den Streifen gemacht:  
   
-![NOKOlino Unterbrechungen](http://www.nikolairadke.de/NOKOlino_mitte_roh_wiki.png)  
+![NOKOlino Unterbrechungen](http://www.nikolairadke.de/NOKOlino/NOKOlino_mitte_roh_wiki.png)  
 
