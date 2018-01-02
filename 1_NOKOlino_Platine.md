@@ -16,7 +16,7 @@ Als nächstes werden die **Unterbrechungen** auf den Streifen gemacht sowie komm
 
 ### Teile auflöten
 
-Nun geht es um die Wurst! Die **Bauteile** werden auf die Platine gelötet, der **Lautsprecher** verbunden und die **Verbindungen** angelötet. 
+Nun geht es um die Wurst! Die **Bauteile** werden auf die Platine gelötet, der **Lautsprecher** verbunden und die **Verbindungen** angelötet. Anschließend wird die Unterseite bzw. Lötseite mit **Schmirgelpapier** etwas geschliffen, damit keine Spitzen die später darunter liegenden Bauteile beschädigen können.  
 
 ![NOKOlino Hauptplatine Schema](http://www.nikolairadke.de/NOKOlino/NOKOlino_mitte_wiki.png)  
   
