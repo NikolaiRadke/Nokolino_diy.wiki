@@ -11,6 +11,19 @@ Hier ergibt sich eine Besonderheit: Sobald NOKO eingesteckt wird, öffnet das MP
 4. Ersten Tabulator anwählen.  
 5. Den Knopf drücken.  
   
+### Linux  
+  
+Für Linux gibt es im Verzeichnis [linux_uploader](https://github.com/NikolaiRadke/NOKOlino/tree/master/linux_uploader) ein praktisches **Kommandozeilen-Tool**. Das ist bereits vorkompilliert (64 Bit).
+  
+1. Testen, ob ``` ./JQ6500 ``` läuft.  
+2. Wenn nicht, muss es selbst kompilliert werden. Dazu einfach ``` make ``` eingeben. 
+3. Noch einmal testen.
+4. Das JQ6500-Modul mit einem Micro-USB-Kabel am System verbinden.  
+5. Die MP3s mit dem Kommando ``` ./jq6500 -f ../mp3/mp3_16MBit/* ```(2 MByte-Module)  oder ``` ./jq6500 -f ../mp3/mp3_8MBit/* ``` (1 MByte-Module) aufspielen.    
+
+### Mac
+Das konnte ich mangels Hardware leider noch nicht testen, sollte aber wie unter **Linux** ablaufen
+  
 Nun werden die Dateien hochgeladen, was anhand eines Fortschrittsbalkens extrem eindrucksvoll dargestellt wird.
 Anschließend kann das Fenster geschlossen werden. Fertig.
   
