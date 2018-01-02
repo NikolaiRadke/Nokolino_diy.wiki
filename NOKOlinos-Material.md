@@ -11,8 +11,9 @@ Für den Zusammenbau werden folgende Dinge benötigt:
 * Montageband  
 * Klebstoff  
 * Isolierband  
-* Schaumgummi, ca. 1cm dick  
 * Etwas Schmirgelpapier  
+* Optional: Schaumgummi 6,2x5,9cm, ca. 1cm dick  
+* Optional: Doppelseitiges Klebeband
 
 ## Material zum Nähen   
 ![NOKOlino Material](http://www.nikolairadke.de/NOKOlino/material.png)
