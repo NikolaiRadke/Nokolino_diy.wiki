@@ -10,3 +10,8 @@ Akku und Lademodul werden auf der **unteren Platine** angebracht, von dort werde
 
 Die Kabel zum **Akku** werden stark gekürzt und an **B+** und **B-** gelötet. Sollten sich am Akku zwei Anschlüsse befinden, so werden nur die Kabel des **roten** Steckers verwendet. Der andere Anschluss kann gekappt und mit Klebstoff oder Schrumpfschlauch verschlossen werden.  
 
+Nun werden noch vier weitere Kabel an **IN+**, **IN-** für den Ladestrom und **OUT+** und **OUT-* für NOKOlinos Betriebsstrom angebracht, ruhig etwas länger (10 cm), die Kabel werden gleich gekürzt.  
+
+Wie auf dem Bild werden **IN+, IN., OUT+** und ein **weiteres Kabel** (auch 10 cm) durch die Klebeschelle geführt und mit zwei Kabelbindern als Zugentlastung abgebunden. **OUT-** bleibt zunächst aussen vor.  
+
+ 
