@@ -12,7 +12,7 @@ Gibt es auch zum [Runterladen](https://github.com/NikolaiRadke/NOKOlino/blob/mas
 **1** Akku 1000mAh, 48x30x9mm  
 **1** Lademodul TP4056-Protect  
 **1** Micro-USB-Buchsenplatine  
-**1** Lochstreifenplatine 160x100mm, 2,54mm Rastermaß für eine 6,2x5,9cm-Platine
+**1** Lochstreifenplatine 160x100mm, 2,54mm Rastermaß für eine 6,2x5,9cm-Platine  
 **1** Platine 160x100mm, unbedruckt für zwei 6,2x5,9-Platinen  
 **1** IC-Sockel, 8-pohlig für den ATtiny  
 **1** Schiebeschalter (2- oder 3-polig) mit Befestigungslöchern  
