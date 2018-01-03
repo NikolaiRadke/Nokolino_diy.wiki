@@ -43,6 +43,14 @@ Der ATtiny benötigt einen Bootloader, um starten zu können. Dabei wird auch di
   
 Nach einigen Sekunden ist Bootloader gebrannt und der ATtiny kann mit eigenen Sketchen bespielt werden.  
 
+### NOKOlino.ino anpassen
+  
+Die Software ist mit meines Erachtens monstertypischen Voreinstellungen ausgerüstet. Wichtig wäre nur ein Schritt:
+  
+1. ATtiny-Modell in Zeile 32 und 33 auswählen (ATtiny85 ist voreingestellt).  
+2. (Optional) Sprachintervall in Zeile 30 einstellen (10 = 10 Minuten ist voreingestellt).
+3. (Optional) Batteriewarung deaktivieren in Zeile 36.  
+  
 ### NOKOlino-Firmware flashen
 
 Jetzt fehlt noch der entsprechende Sketch. Es liegen zwei Programme vor **NOKOlino.ino** und **NOKOlino_easy.ino**. NOKOlino_easy.ino dient zu Lernzwecken, um NOKOlinos Programmablauf besser nachvollziehen zu können. Die eigentliche und umfangreichere Software ist jedoch NOKOlino.ino und soll jetzt installiert werden:
