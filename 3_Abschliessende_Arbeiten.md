@@ -6,9 +6,7 @@ Das meiste wäre geschafft. Jetzt werden die einzelnen Schichten zu einem attrak
   
 Die **mittlere Platine** wird umgedreht, so dass die Kappen der Taster nach unten zeigen. Auf die Spitzen der Kappen kommt jeweils ein Tropfen Klebstoff, die Platine wird auf die **obere Platine** gelegt und beschwert, so dass die Kappen der Taster mit der Platine fest verklebt sind. Erst nach aushärten des Klebers die Beschwerung abnehmen. So kann das Innenleben bei Bedarf noch geöffnet werden, indem die Taster aus dem Kappen gezogen werden. Wer auf das **optionale Schaumgummi** nicht verzichten will, sollte es spätestens jetzt verkleben...   
 
-![NOKOlino Zusammen](http://www.nikolairadke.de/NOKOlino/nokolino_zusammen.png)  
-
-Die Platinen KQNN mit einer **Schere** oder **Seitenschneider** und einer **Feile** noch gestutzt werden. Abschließend werden die Seiten das Innenlebens mit Isolierband umwickelt.
+Die Platinen Können mit einer **Schere** oder **Seitenschneider** und einer **Feile** noch gestutzt werden. Abschließend werden die Seiten das Innenlebens mit Isolierband umwickelt.
 
 ### Endspurt  
   
