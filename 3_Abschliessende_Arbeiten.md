@@ -12,5 +12,7 @@ Die Platinen KQNN mit einer **Schere** oder **Seitenschneider** und einer **Feil
 
 ### Endspurt  
   
-Nach dem Einschalten funktioniert natürlich alles. Jetzt kann dieses Spielwerk noch in eine Hülle. Dazu könnte eine ausgediente Spieluhr dienen, um ihr neues Leben einzuhauchen, oder eben, wie hier, in ein knuddeliges Monsterkostüm genährt werden. Weiter geht es mit [Bauanleitung Monster](NOKOlino_Huelle).  
+Nach dem Einschalten funktioniert natürlich alles. Jetzt kann dieses Spielwerk noch in eine Hülle. Dazu könnte eine ausgediente Spieluhr dienen, um ihr neues Leben einzuhauchen, oder eben, wie hier, in ein knuddeliges Monsterkostüm genährt werden.  
+  
+Weiter geht es mit [Bauanleitung Monster](NOKOlino_Huelle).  
 
