@@ -26,7 +26,7 @@ Alle diese Teile auf einem Haufen sollte dann so aussehen:
 ### Zum Flashen das ATtiny  
   
 - Arduino (Uno, Nano,...)  
-- 1 Elko 10nF  
+- 1 Elko 10µF  
 - Steckbrett und Steckdrähte zum Verbinden  
 
 ### Und natürlich...  
