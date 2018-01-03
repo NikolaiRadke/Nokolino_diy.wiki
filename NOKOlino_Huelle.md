@@ -21,7 +21,9 @@ NOKOlions Aussenhaut ist eine kleinere Variante von NOKOs Schnittmuster, der wie
   
 **7.** Hülle vorsichtig um NOKOlino ziehen. NOKOlino mit Füllwatte füllen und modellieren. Je moppeliger, desto stabiler wird er. Stürze aus 3 Metern auf harten Boden sind für den kleinen zähen Kerl dann kein Problem.  
   
-**8.** Den USB-Eingang samt Schalter mit ein paar Handstichen fixieren.  
+**8.** Den USB-Eingang samt Schalter mit ein paar Handstichen fixieren:
+  
+![NOKOlino Schalter](http://www.nikolairadke.de/NOKOlino/nokolino_schalter.png)  
   
 **14.** Noch einmal mit Füllwatte nachmodellieren, denn NOKOlino wird jetzt geschlossen, eingeschaltet und getestet.  
 
