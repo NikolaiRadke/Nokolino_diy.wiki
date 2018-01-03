@@ -41,7 +41,7 @@ Der ATtiny benötigt einen Bootloader, um starten zu können. Dabei wird auch di
 5. Unter ``` Werkzeuge > Clock > 8 MHz (internal) ``` auswählen.  
 4. Unter ``` Werkzeuge > Bootloader brennen ``` starten.  
   
-Nach einigen Sekunden ist Bootloader gebrannt und der ATtiny kann mit eigenen Sketchen bespielt werden.  
+Nach einigen Sekunden ist der Bootloader gebrannt und der ATtiny kann mit eigenen Sketchen bespielt werden.  
   
 ### NOKOlino-Firmware flashen
 
