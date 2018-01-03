@@ -13,3 +13,19 @@ NOKOlions Aussenhaut ist eine kleinere Variante von NOKOs Schnittmuster, der wie
    
 ![NOKOlino Hülle](http://www.nikolairadke.de/NOKOlino/nokolino_huelle.png)    
   
+**4.** Gesicht entwerfen: NOKO kann lachen oder schmollen, Zwinkern oder die Zähne fletschen - oder auch frech die Zunge rausstrecken. Es liegt im Gusto des Schöpfers, wie NOKOlino ausschauen soll.  
+  
+**5.** Auge(n), Mund, Nase usw. mit Stickgarn mit groben Stichen von Hand aufnähen.  
+
+**6.** Vorder- und Rückseite Rechts auf Rechts stecken. Zusammennähen.  Dabei eine Öffnung für **USB-Anschluss und Schalter** lassen. Die **Nahtzugabe** an allen Ecken etwas einschneiden, um schöne Konturen zu bekommen.  
+  
+**7.** Hülle vorsichtig um NOKOlino ziehen. NOKOlino mit Füllwatte füllen und modellieren. Je moppeliger, desto stabiler wird er. Stürze aus 3 Metern auf harten Boden sind für den kleinen zähen Kerl dann kein Problem.  
+  
+**8.** Den USB-Eingang samt Schalter mit ein paar Handstichen fixieren.  
+  
+**14.** Noch einmal mit Füllwatte nachmodellieren, denn NOKOlino wird jetzt geschlossen, eingeschaltet und getestet.  
+
+### Und fertig!    
+
+Wirklich?    
+Ein paar kleine Schritte sind noch zu erledigen, und zwar im letzten Kapitel mit dem bedeutungsvollen Namen [Fertig!](Fertig). Dort gibt es auch ein Foto vom NOKOlino aus diesem Wiki.  
