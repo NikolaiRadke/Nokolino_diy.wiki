@@ -1,6 +1,6 @@
 # Bauanleitung Technik
   
-NOKOlinos Innenleben besteht im Wesentlichen aus einem Stapel von drei Platinen. An einem Nachmittag sollte sich ein NOKOline zusammenbauen lassen.
+NOKOlinos Innenleben besteht im Wesentlichen aus einem Stapel von drei Platinen. An einem Nachmittag sollte sich ein NOKOlino zusammenbauen lassen.
   
 ![NOKOlino innen](http://www.nikolairadke.de/NOKOlino/nokolino_innen.png)  
 
