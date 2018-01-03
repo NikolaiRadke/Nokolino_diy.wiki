@@ -5,7 +5,7 @@ Stand: 03.01.2018 - [Neues im Wiki](https://github.com/NikolaiRadke/NOKOlino/wik
 **Hey Du! Komm mal her!**  
 So wie sein großer Bruder NOKO spricht NOKOlino frech und fröhlich mit seiner Umgebung. Aber im Gegensatz zu NOKO ist er eigensinniger - kein Radio, ein Display, kein Schnickschnack. Nur ein Ein- und Ausschalter sowie ein großer Button, dafür ist er klein, gibt ab und an Kommentare von sich, kann tagelang aktiv bleiben und ist, im Gegensatz zu seinem großen Bruder, sehr leicht zu bauen.
 
-Ein gut gepolsteter NOKOlino übersteht auch gut meterhohe Stürze und neugierige Kinderhände - und sollte es gar kein Monster sein, passt ein NOKOlino-Inneres auch hervorragend in eine alte Spieluhr als Spielwerkersatz. 
+Ein gut gepolsteter NOKOlino übersteht auch gut meterhohe Stürze und neugierige (Klein-)Kinderhände - und sollte es gar kein Monster sein, passt ein NOKOlino-Inneres auch hervorragend in eine alte Spieluhr als Spielwerkersatz, vielleicht mit anderen Sounds oder Liedern. 
   
 ![NOKOlino stilisiert](http://www.nikolairadke.de/NOKOlino/nokolino2.png)
   
