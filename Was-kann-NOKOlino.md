@@ -9,7 +9,7 @@ Wenn rumsitzen und ab und an einen Kommentar von sich geben ein Können ist, so 
 **Bauchtaste**  
   
 ![NOKOlino Bauch](http://www.nikolairadke.de/NOKOlino/nokolino_bauch.png)  
-Ebenso kommentiert er es, wenn sein Bauch gedrückt wird, er ist nämlich schrecklich kitzelig.  
+Ebenso kommentiert er es, wenn sein Bauch gedrückt wird, er ist nämlich schrecklich kitzelig. Diese Taste besteht eigenlich aus vier Einzeltastern, die zusammen eine große Schaltfläche ergeben. Kann man nicht verfehlen.    
   
 **USB-Anschluss und Ein-/Ausschalter**  
   
