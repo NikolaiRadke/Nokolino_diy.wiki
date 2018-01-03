@@ -1,0 +1,16 @@
+# Danke
+
+an alle Leute, die bei der Entwicklung mitgeholfen haben:  
+
+* **Mein Vater** für Verstärkerdesign, Konstruktionsdesign, viel Lötarbeit  und technischer Unterstützung.  
+* **Meine Mutter** für Hinweise zur Monsterhülle  
+* **Nora Lindner** für Näharbeit und Hüllenkonstruktion sowie Sprach- und Rechtschreibkorrekuren.  
+* **Carsten Caniglia** für NOKOlinos (und NOKOs) Stimme. Hier ist seine [Homepage](http://www.carstencaniglia.com).  
+
+Verwendete Ressourcen:  
+
+- **Arduino Board und IDE** - [www.arduino.cc](http://www.arduino.cc)  
+- **ATtiny core** - [David A. Mellis](https://github.com/damellis)  
+- **JQ6500 uploader** - [Max Reinhard](http://chiselapp.com/user/rmax/repository/jq6500/home)  
+- **Hülleninspiration - Ninni** - [RevoluzZa Blog](http://blog.revoluzzza.com/2009/02/25/tutorial-hopw-to-sew-a-revoluzzzionary-monster-wie-man-ein-revoluzzzionares-monster-naht/)  
+- **VCC messen** - [Tim on mikrocontroller.net](https://www.mikrocontroller.net/topic/315667)  
