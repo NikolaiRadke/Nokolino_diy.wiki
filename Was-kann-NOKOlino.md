@@ -1,6 +1,6 @@
 # Wer oder was ist NOKOlino?
 
-NOKOlino ist zuhause, der kleine Bruder von NOKO. Der kleine freche Bruder von NOKO. Nein, der kleine NOCH frechere Bruder von NOKO. Denn während NOKO noch Musik spielen und seinen Besitzer wecken kann, ein Licht in der Nacht bietet und immer die Uhrzeit weiß, ist NOKOlino nur frech. Aber er ist ja noch so klein und kann das, was sein großer Bruder alles kann, noch nicht. Dafür ist er niedlich, klein und ein witziger Begleiter.  
+NOKOlino ist zu Hause, der kleine Bruder von NOKO. Der kleine freche Bruder von NOKO. Nein, der kleine NOCH frechere Bruder von NOKO. Denn während NOKO noch Musik spielen und seinen Besitzer wecken kann, ein Licht in der Nacht bietet und immer die Uhrzeit weiß, ist NOKOlino nur frech. Aber er ist ja noch so klein und kann das, was sein großer Bruder alles kann, noch nicht. Dafür ist er niedlich, klein und ein witziger Begleiter.  
   
 NOKO steht für NOras und NiKOs Monster. NOKOlino ist also ein kleiner NOKO.
 
