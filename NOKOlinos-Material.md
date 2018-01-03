@@ -19,7 +19,7 @@ Für den Zusammenbau werden folgende Dinge benötigt:
 ![NOKOlino Material](http://www.nikolairadke.de/NOKOlino/material.png)
 
 * Fleecestoff - ca. **20cm**, für NOKOlinos Hülle. Kann ruhig etwas derber sein. 
-* dünner Filz - um das Innenleben einzuwickeln.   
+* Dünner Filz - um das Innenleben einzuwickeln.   
 * Filzreste - für Augen, Nase, Mund, Zähne... was auch immer NOKOlino für "Deko" gekommen soll.  
 * Stickgarn - für NOKOlinos Mund.  
 * Passendes Nähgarn - um NOKOlinio zusammenzunähen.  
