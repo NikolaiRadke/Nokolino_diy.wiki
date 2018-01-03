@@ -22,7 +22,7 @@ Anschließend kann das Fenster geschlossen werden. Fertig.
 Für Linux gibt es im Verzeichnis [linux_uploader](https://github.com/NikolaiRadke/NOKOlino/tree/master/linux_uploader) ein praktisches **Kommandozeilen-Tool** von [Max Reinhard](https://chiselapp.com/user/rmax/repository/jq6500/info/c1573d3e82fb9bb3) und liegt bereits kompilliert (64 Bit) vor.
   
 1. Testen, ob ``` ./JQ6500 ``` läuft.  
-2. Wenn nicht, muss es selbst kompilliert werden. Dazu einfach ``` make ``` eingeben. 
+2. Wenn nicht, muss es selbst kompiliert werden. Dazu einfach ``` make ``` eingeben. 
 3. Noch einmal testen.
 4. Das JQ6500-Modul mit einem Micro-USB-Kabel am System verbinden.  
 5. Die MP3s mit dem Kommando ``` ./jq6500 -f ../mp3/mp3_16MBit/* ```(2 MByte-Module)  oder ``` ./jq6500 -f ../mp3/mp3_8MBit/* ``` (1 MByte-Module) aufspielen.    
