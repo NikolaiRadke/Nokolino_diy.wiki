@@ -40,5 +40,5 @@ Nach einiger Zeit sollte sich NOKOlino auch von alleine melden. Fällt die Spann
 
 ## Fertig  
 
-Naja, fast. Nun muss NOKOlino noch alltagstauglich gemacht werden. Wie das geht wird in den nächsten Kapiteln beschrieben, beginnend mit der technischen [Bauanleitung](https://github.com/NikolaiRadke/NOKOlino/wiki/NOKOlino_Technik)  
+Naja, fast. Nun muss NOKOlino noch alltagstauglich gemacht werden. Wie das geht, wird in den nächsten Kapiteln beschrieben, beginnend mit der technischen [Bauanleitung](https://github.com/NikolaiRadke/NOKOlino/wiki/NOKOlino_Technik)  
 
