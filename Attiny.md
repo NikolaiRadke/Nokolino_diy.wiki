@@ -42,23 +42,19 @@ Der ATtiny benötigt einen Bootloader, um starten zu können. Dabei wird auch di
 4. Unter ``` Werkzeuge > Bootloader brennen ``` starten.  
   
 Nach einigen Sekunden ist Bootloader gebrannt und der ATtiny kann mit eigenen Sketchen bespielt werden.  
+  
+### NOKOlino-Firmware flashen
 
-### NOKOlino.ino anpassen
+Jetzt fehlt noch der entsprechende Sketch. Es liegen zwei Programme vor **NOKOlino.ino** und **NOKOlino_easy.ino**. NOKOlino_easy.ino dient zu Lernzwecken, um NOKOlinos Programmablauf besser nachvollziehen zu können. Die eigentliche und umfangreichere Software ist jedoch NOKOlino.ino und soll jetzt installiert werden. Dazu wird zunächst **NOKOlino.ino** in der IDE geöffnet.
   
 Die Software ist mit meines Erachtens monstertypischen Voreinstellungen ausgerüstet. Wichtig wäre nur ein Schritt:
   
 1. ATtiny-Modell in Zeile 32 und 33 auswählen (ATtiny85 ist voreingestellt).  
 2. (Optional) Sprachintervall in Zeile 30 einstellen (10 = 10 Minuten ist voreingestellt).
 3. (Optional) Batteriewarung deaktivieren in Zeile 36.  
+4. Sketch Hochladen.  
   
-### NOKOlino-Firmware flashen
-
-Jetzt fehlt noch der entsprechende Sketch. Es liegen zwei Programme vor **NOKOlino.ino** und **NOKOlino_easy.ino**. NOKOlino_easy.ino dient zu Lernzwecken, um NOKOlinos Programmablauf besser nachvollziehen zu können. Die eigentliche und umfangreichere Software ist jedoch NOKOlino.ino und soll jetzt installiert werden:
-  
-1. **NOKOlino.ino** öffnen.  
-2. Sketch Hochladen.  
-  
-Das funktioniert natürlich auch mit jedem anderen Sketch. Wer mag kann sich jetzt an den ATMEL-Winzlingen austoben und z.B. einen mächtigen Blink-Sketch (mit entsprechender Hardware) ausprobieren. Ansonsten kann die Verbindung nun getrennt und der ATtiny entfernt werden. Den Aufbau sollte jeder ruhig noch eine Weile so belassen, um ggf. Anpassungen am Sketch vornehmen zu können.  
+Das Hochladen funktioniert natürlich auch mit jedem anderen Sketch. Wer mag kann sich jetzt an den ATMEL-Winzlingen austoben und z.B. einen mächtigen Blink-Sketch (mit entsprechender Hardware) ausprobieren. Ansonsten kann die Verbindung nun getrennt und der ATtiny entfernt werden. Den Aufbau sollte jeder ruhig noch eine Weile so belassen, um ggf. Anpassungen am Sketch vornehmen zu können.  
   
 Als nächstes wird das MP3-Modul bespielt. Wie das geht, wird im [nächsten Kapitel](MP3s-aufspielen) beschrieben.
 
