@@ -6,8 +6,8 @@ Gibt es auch zum [Runterladen](https://github.com/NikolaiRadke/NOKOlino/blob/mas
   
 **1** ATtiny85 oder ATtiny45  
 **1** Arduino (UNO, Nano,...)  
-**1** Elko 10nF  
-**1** MP3-Modul JQ6500  
+**1** Elko 10µF  
+**1** MP3-Modul JQ6500-16p  
 **1** Lautsprecher 8Ohm, rechteckig, ca. 20x40mm  
 **1** Akku 1000mAh, 48x30x9mm  
 **1** Lademodul TP4056-Protect  
