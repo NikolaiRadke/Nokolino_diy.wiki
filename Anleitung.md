@@ -3,7 +3,7 @@ NOKOlino hat genau eine Taste - die Bedienung sollte also wirklich leicht fallen
   
 [NOKOlino/manual/](https://github.com/NikolaiRadke/NOKOlino/tree/master/manual)  
 
-Die Anleitung wurde mit [Scribus](http://www.scribus.net/) erstellt. Anleitung, Quelldatei NOKOlino_deutsch.sla sowie alle benötigten Bilddateien und Schriften befinden sich im Unterordner
+Die Anleitung wurde mit [Scribus](http://www.scribus.net/) erstellt. Anleitung, Quelldatei *NOKOlino_deutsch.sla* sowie alle benötigten Bilddateien und Schriften befinden sich im Unterordner
 
 [NOKOlino/manual/scribus](https://github.com/NikolaiRadke/NOKOlino/tree/master/manual/scribus)  
   
