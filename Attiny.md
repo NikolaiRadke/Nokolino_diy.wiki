@@ -51,7 +51,7 @@ Die Software ist mit meines Erachtens monstertypischen Voreinstellungen ausgerü
   
 1. ATtiny-Modell in Zeile 32 und 33 auswählen (ATtiny85 ist voreingestellt).  
 2. (Optional) Sprachintervall in Zeile 30 einstellen (10 = 10 Minuten ist voreingestellt).
-3. (Optional) Batteriewarung deaktivieren in Zeile 36.  
+3. (Optional) Batteriewarung deaktivieren in Zeile 39.  
 4. Sketch Hochladen.  
   
 Das Hochladen funktioniert natürlich auch mit jedem anderen Sketch. Wer mag kann sich jetzt an den ATMEL-Winzlingen austoben und z.B. einen mächtigen Blink-Sketch (mit entsprechender Hardware) ausprobieren. Ansonsten kann die Verbindung nun getrennt und der ATtiny entfernt werden. Den Aufbau sollte jeder ruhig noch eine Weile so belassen, um ggf. Anpassungen am Sketch vornehmen zu können.  
