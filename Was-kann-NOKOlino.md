@@ -6,6 +6,10 @@ NOKO steht für NOras und NiKOs Monster. NOKOlino ist also ein kleiner NOKO.
 
 ### Was kann NOKOlino?
 Wenn rumsitzen und ab und an einen Kommentar von sich geben ein Können ist, so kann NOKOlino das wirklich gut.  
+
+### Ah ja. Und was kann er ...rein technisch?
+  
+Wirt seine Taste gedrückt, fängt er an zu lachen. Er ist nämlich kitzelig. Wenn er einfach nur eingeschaltet ist, so sagt er statistisch alle 10 Minuten etwas zufällig ausgewähltes. Das ist doch eine ganze Menge für ein Stoffmonster!  
   
 **Bauchtaste**  
   
