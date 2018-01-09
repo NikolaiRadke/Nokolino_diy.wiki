@@ -1,6 +1,6 @@
 # Bauanleitung Prototyp
 
-Bevor es ans Löten geht, ist es doch sinnvoll, erst einmal einen Prototypen zu bauen, um den programmierten ATtiny zu und das bespielte MP3-Modul zu testen und natürlich um sich von den mannigfaltigen Möglichkeiten eines NOKOlinos zum Weiterbauen zu ermutigen.  
+Bevor es ans Löten geht, ist es doch sinnvoll, erst einmal einen Prototypen zu bauen, um den programmierten ATtiny und das bespielte MP3-Modul zu testen und natürlich um sich von den mannigfaltigen Möglichkeiten eines NOKOlinos zum Weiterbauen zu ermutigen.  
 
 Für den Prototyp werden, neben dem obligatorischen Steckbrett samt Kabeln bzw. Steckbrücken folgende Komponenten benötigt:  
 
