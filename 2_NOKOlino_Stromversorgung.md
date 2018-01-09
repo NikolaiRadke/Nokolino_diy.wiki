@@ -1,6 +1,6 @@
 # Teil 2: Stromversorgung  
   
-NOKOlino stillt seinen Hunger mit einem **1000mAh-Akku**, der über ein **Lademodul** aufgeladen wird. Akku und Modul sollten ensprechende Überlade- und Überlastungsschutzschaltungen haben! Ein Step-Up, wie bei NOKO brauch NOKOlino nicht. Der Akku liefert über ca. 60 Stunden eine Spannung von 4,2 bis 2,5V, bevor die Schaltung ihn abriegelt. Der ATtiny läuft bereits ab 1,8V und das MP3-Modul verweigert erst ab 3,3V seinen Dienst. Von dort bis 2,5V sind es nur einige Minuten, daher warnt NOKOlino etwa eine Stunde vorher, bei 3,5V, mit einem *Piep*.  
+NOKOlino stillt seinen Hunger mit einem **1000mAh-Akku**, der über ein **Lademodul** aufgeladen wird. Akku und Modul sollten ensprechende Überlade- und Überlastungsschutzschaltungen haben! Ein Step-Up, wie bei NOKO braucht NOKOlino nicht. Der Akku liefert über ca. 60 Stunden eine Spannung von 4,2 bis 2,5V, bevor die Schaltung ihn abriegelt. Der ATtiny läuft bereits ab 1,8V und das MP3-Modul verweigert erst ab 3,3V seinen Dienst. Von dort bis 2,5V sind es nur einige Minuten, daher warnt NOKOlino etwa eine Stunde vorher, bei 3,5V, mit einem *Piep*.  
 
 ### Lademodul
 
@@ -20,7 +20,7 @@ Diese Kombination wird NOKOlinos Schnittstelle zur Außenwelt. Zuerst soll der S
   
 ![NOKOlino USB Port und Schalter](http://www.nikolairadke.de/NOKOlino/nokolino_usb_port.png)  
   
-Wie auf dem Foto werden die Kabel zur Zugentlastung von oben und von unten durch die Montagelöcher geführt und an den entsprechenden Stellen angelötet: **IN+** und **IN-** an **VIN** und **GND** an der USB-Platine, **OUT+** und das vorher durch die Kabelschelle geführte **vierte Kabel** an den **mittleren** und einen der **äußeren** Pole des Schalters. Die Anordung ist egal. Nun werden alle vier Kabel leicht ineinander verdreht. Der Abstand zwischen Port und Kabel sollte etwa *5-6cm* betragen, die Kabel müssen also vorher Entsprechend gekürzt werden.  
+Wie auf dem Foto werden die Kabel zur Zugentlastung von oben und von unten durch die Montagelöcher geführt und an den entsprechenden Stellen angelötet: **IN+** und **IN-** an **VIN** und **GND** an der USB-Platine, **OUT+** und das vorher durch die Kabelschelle geführte **vierte Kabel** an den **mittleren** und einen der **äußeren** Pole des Schalters. Die Anordung ist egal. Nun werden alle vier Kabel leicht ineinander verdreht. Der Abstand zwischen Port und Kabel sollte etwa *5-6cm* betragen, die Kabel müssen also vorher entsprechend gekürzt werden.  
 
 ### Untere Platine  
 
@@ -32,7 +32,7 @@ Der **Akku** und das **Lademodul** werden mit **Montageband** auf die Platine ge
 
 ### Und weiter
 
-Jetzt sollte die Stromversorgung stehen. Wird ein Kabel am Port angeschlossen, sollte am Lademodul eine Lampe angehen: Rot für geladen oder Blau für aufgeladen. Zeit, NOKOlino zu erwecken und den Schalter umzulegen. Ein paar Sekunden warten (niemand ist sofort wach!) und eine Taste gedrückt - Du bist fast fertig, NOKOlino! 
+Jetzt sollte die Stromversorgung stehen. Wird ein Kabel am Port angeschlossen, sollte am Lademodul eine Lampe angehen: rot für geladen oder blau für aufgeladen. Zeit, NOKOlino zu erwecken und den Schalter umzulegen. Ein paar Sekunden warten (niemand ist sofort wach!) und eine Taste gedrückt - Du bist fast fertig, NOKOlino! 
   
 Es geht zu [Teil 3: Abschließende Arbeiten](https://github.com/NikolaiRadke/NOKOlino/wiki/3_Abschliessende_Arbeiten)  
   
