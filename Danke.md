@@ -6,6 +6,7 @@ an alle Leute, die bei der Entwicklung mitgeholfen haben:
 * **Meine Mutter** für Hinweise zur Monsterhülle  
 * **Nora Lindner** für Näharbeit und Hüllenkonstruktion sowie Sprach- und Rechtschreibkorrekuren.  
 * **Carsten Caniglia** für NOKOlinos (und NOKOs) Stimme. Hier ist seine [Homepage](http://www.carstencaniglia.com).  
+* **Helga Hanssen** vom Make Magazin für die Vorstellung im Heise-Ticker.  
   
 Und an die Communitiy für Verbesserungen und Fehlerkorrekturen:  
   
