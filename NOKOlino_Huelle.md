@@ -1,7 +1,7 @@
 # Bauanleitung Monster
 
 
-NOKOlions Aussenhaut ist eine kleinere Variante von NOKOs Schnittmuster, der wiederum dem Free Tutorial *Monster Ninni* von [REVOLUZZZA](http://blog.revoluzzza.com/2009/02/25/tutorial-hopw-to-sew-a-revoluzzzionary-monster-wie-man-ein-revoluzzzionares-monster-naht/) angelegt ist. Natürlich ist jede andere Form denkbar, sechs Beine, Geweih oder ein Plumssack mit Augen - alles ist möglich, alles ist NOKO und alles ist NOKOlino, nur eben kleiner. Viel Spaß beim Kreativsein.  
+NOKOlions Aussenhaut ist eine kleinere Variante von NOKOs Schnittmuster, der wiederum dem Free Tutorial *Monster Ninni* von [REVOLUZZZA](http://blog.revoluzzza.com/2009/02/25/tutorial-hopw-to-sew-a-revoluzzzionary-monster-wie-man-ein-revoluzzzionares-monster-naht/) angelehnt ist. Natürlich ist jede andere Form denkbar, sechs Beine, Geweih oder ein Plumssack mit Augen - alles ist möglich, alles ist NOKO und alles ist NOKOlino, nur eben kleiner. Viel Spaß beim Kreativsein.  
   
 **Zeitaufwand:** 2 Stunden.  
   
@@ -13,7 +13,7 @@ NOKOlions Aussenhaut ist eine kleinere Variante von NOKOs Schnittmuster, der wie
    
 ![NOKOlino Hülle](http://www.nikolairadke.de/NOKOlino/nokolino_huelle.png)    
   
-**4.** Gesicht entwerfen: NOKO kann lachen oder schmollen, Zwinkern oder die Zähne fletschen - oder auch frech die Zunge rausstrecken. Es liegt im Gusto des Schöpfers, wie NOKOlino ausschauen soll.  
+**4.** Gesicht entwerfen: NOKO kann lachen oder schmollen, zwinkern oder die Zähne fletschen - oder auch frech die Zunge rausstrecken. Es liegt im Gusto des Schöpfers, wie NOKOlino ausschauen soll.  
   
 **5.** Auge(n), Mund, Nase usw. mit Stickgarn mit groben Stichen von Hand aufnähen.  
 
