@@ -18,7 +18,7 @@ Auch für dieses Wiki gilt: **Es sind keine Programmierkenntnisse nötig**. Die 
   
 ![JQ6500](http://www.nikolairadke.de/NOKOlino/mp3modul.png)  
   
-Wie auch bei NOKO verrichtet im NOKOlino ein **JQ6500-16p** seinen Dienst. Allerdings handelt es sich hierbei um die 16P-Variante, also mit 16 statt mit 28 Pins, wie beim JQ6500-28p. Anstelle einer SD-Karte wird hier der Modul-eigene Flashspeicher verwendet. **2 MByte** sind nicht gerade überwältigend, aber um NOKOlinos Sprüche in guter Qualität wiederzugeben genau ausreichend. Es kann passieren, eine Variante mit nur **1 MByte** zu erwischen. Auch die wird berücksichtigt.  
+Wie auch bei NOKO verrichtet im NOKOlino ein **JQ6500-16p** seinen Dienst. Allerdings handelt es sich hierbei um die 16P-Variante, also mit 16 statt mit 28 Pins, wie beim JQ6500-28p. Anstelle einer SD-Karte wird hier der moduleigene Flashspeicher verwendet. **2 MByte** sind nicht gerade überwältigend, aber um NOKOlinos Sprüche in guter Qualität wiederzugeben genau ausreichend. Es kann passieren, eine Variante mit nur **1 MByte** zu erwischen. Auch die wird berücksichtigt.  
 
 Bespielt wird das Modul unter Windows über eine attraktive chinesische Oberfläche, für Linux befindet sich ein Tool in diesem GitHub. Es ist auch in dieser Variante ein schreckliches Modul, da es kaum dokumentiert ist. Dafür hat es, im Gegensatz zu seinem großen Bruder, einen effizienten und auch funktionierenden Stromsparmodus. Zu haben sind diese einfach anzusteuernden Module ab **2€**.
   
@@ -38,7 +38,7 @@ Als netzunabhängige Stromversorgung dient ein Lithium-Polymer Akku mit 3,7V und
 
 ![NOKOlino Lademodul](http://www.nikolairadke.de/NOKOlino/lademodul2.png)  
   
-Geladen wird NOKOlinos Akku über dieses Modul mit **5V, 1A**. Im Gegensatz zu NOKOs TP4056 hat dieses Modul einen Entladeschutz, der bei NOKO durch den Step-Up gewährleistet wird. Dieses Modul kostet aber ähnlich viel bzw. wenig. Sie sind ab **1€** zu haben. Aus China gibt es 10 für 2€... Beim Kauf auf die **6 Anschlüsse** achten!  
+Geladen wird NOKOlinos Akku über dieses Modul mit **5V, 1A**. Im Gegensatz zu NOKOs TP4056 hat dieses Modul einen Entladeschutz, der bei NOKO durch den Step-Up gewährleistet wird. Dieses Modul kostet aber ähnlich viel bzw. wenig. Es ist ab **1€** zu haben. Aus China gibt es 10 für 2€... Beim Kauf auf die **6 Anschlüsse** achten!  
   
 ### Micro-USB-Buchse
   
