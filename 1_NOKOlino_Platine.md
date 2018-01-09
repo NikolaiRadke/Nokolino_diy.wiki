@@ -8,7 +8,7 @@ Zunächst werden die Platinen vorbereitet. Dazu werden die drei Einzelplatinen a
 * **1x** 6,2x5,9cm (=19x23 Löcher) Streifenplatine für die **Mitte** - siehe unten
 * **2x** 6,2x5,9cm für **oben** und **unten**
 
-Die Ecken sollten mit einer Feile schön abgerundet werden, um sich nicht beim bauen blutig zu machen. Wenn alles fertig ist, werden die Platinen noch nachbearbeitet.  
+Die Ecken sollten mit einer Feile schön abgerundet werden, um sich nicht beim Bauen blutig zu machen. Wenn alles fertig ist, werden die Platinen noch nachbearbeitet.  
   
 Als nächstes werden die **Unterbrechungen** auf den Streifen gemacht sowie kommende **GND** und **VIN** markiert:  
   
@@ -22,7 +22,7 @@ Nun geht es um die Wurst! Die **Bauteile** werden auf die Platine gelötet, der 
   
 **Optional:** Auf der Oberseite kann nun **doppelseitiges Klebeband** geklebt werden. Frei gelassen werden dabei der Lautsprecher und die vier Ecken der Tasten. Dort kann später eine **Schaumgummiplatte** mit entsprechenden **Aussparungen** zur Klangverbesserung geklebt werden. 
 
-Jetzt wird der **ATtiny** auf den Sockel gesteckt, der **Lautsprecher** mit den beiden **M3-Schrauben** samt Muttern auf die obere Platine geschraubt und an **VIN** und **GND** Kabel zum Testen angebracht. Am Ende sollte das ganze etwa so aussehen:  
+Jetzt wird der **ATtiny** auf den Sockel gesteckt, der **Lautsprecher** mit den beiden **M3-Schrauben** samt Muttern auf die obere Platine geschraubt und an **VIN** und **GND** Kabel zum Testen angebracht. Am Ende sollte das Ganze etwa so aussehen:  
 
 ![NOKOlino Mittlere Platine](http://www.nikolairadke.de/NOKOlino/mittlere_platine.png)  
   
