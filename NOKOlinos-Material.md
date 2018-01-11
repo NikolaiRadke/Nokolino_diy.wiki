@@ -5,7 +5,7 @@ All die Module und Komponenten brauchen **kein** Gehäuse. Die gestapelten Plati
 ## Innenleben   
     
 Für den Zusammenbau werden folgende Dinge benötigt:  
-* **2** M3-Senkkopf-Schrauben mit Muttern, 10mm  
+* **2** M2-Senkkopf-Schrauben mit Muttern, 10mm  
 * **1** kleine Klebeschelle (Oder ein weiter Kabelbinder)  
 * **2** kurze Kabelbinder  
 * Montageband  
