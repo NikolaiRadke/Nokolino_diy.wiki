@@ -6,5 +6,5 @@ Die Änderungen an der Software werden ja bereits dokumentiert: https://github.c
 * **11.01.2018** Fehlerkorrekturen:  
   * [Teil 1: Hauptplatine](1_NOKOlino_Platine): Die **Lautsprecherausgänge** des **MP3-Moduls** waren falsch markiert,sie liegen an **Pin 1 (+), Pin 2 (-)**, nicht an **Pin 1 (+), Pin 3 (-)**.  
   * Es werden 2 **M2**-Schrauben verwendet, statt 2 **M3**-Schrauben.  
-  * Hinweis, die **Busy**-Auswertung bei einem Breadboard einzustellen ist, wurde hinzugefügt. In diesem Fall sollte in Zeile **49** der Wert von 1 auf 50 oder höher gesetzt werden. Beim einsetzen in die gelötete Platine muss der Wert wieder auf 1 zurück gesetzt werden.  
+  * Hinweise, wie die **Busy**-Auswertung bei einem Breadboard einzustellen ist, wurde hinzugefügt. In diesem Fall sollte in Zeile **49** der Wert von 1 auf 50 oder höher gesetzt werden. Beim einsetzen in die gelötete Platine muss der Wert wieder auf 1 zurück gesetzt werden.  
 * **03.01.2018** NOKOlino ist fertig, das Wiki ist am Start!  
