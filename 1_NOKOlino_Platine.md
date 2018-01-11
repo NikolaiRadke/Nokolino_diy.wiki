@@ -22,7 +22,7 @@ Nun geht es um die Wurst! Die **Bauteile** werden auf die Platine gelötet, der 
   
 **Optional:** Auf der Oberseite kann nun **doppelseitiges Klebeband** geklebt werden. Frei gelassen werden dabei der Lautsprecher und die vier Ecken der Tasten. Dort kann später eine **Schaumgummiplatte** mit entsprechenden **Aussparungen** zur Klangverbesserung geklebt werden. 
 
-Jetzt wird der **ATtiny** auf den Sockel gesteckt, der **Lautsprecher** mit den beiden **M3-Schrauben** samt Muttern auf die obere Platine geschraubt und an **VIN** und **GND** Kabel zum Testen angebracht. Am Ende sollte das Ganze etwa so aussehen:  
+Jetzt wird der **ATtiny** auf den Sockel gesteckt, der **Lautsprecher** mit den beiden **M2-Schrauben** samt Muttern auf die obere Platine geschraubt und an **VIN** und **GND** Kabel zum Testen angebracht. Am Ende sollte das Ganze etwa so aussehen:  
 
 ![NOKOlino Mittlere Platine](http://www.nikolairadke.de/NOKOlino/mittlere_platine.png)  
   
