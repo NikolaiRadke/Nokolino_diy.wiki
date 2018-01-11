@@ -38,6 +38,10 @@ Nun kann NOKOlino nach ca. drei Sekunden getestet werden. Wird der Knopf gedrüc
 
 Nach einiger Zeit sollte sich NOKOlino auch von alleine melden. Fällt die Spannung unter **3,6V**, so warnt er mit einem *Piep*. Bei einer Spannung unter **3,3V** sollte er keinen Mucks mehr von sich geben.  
 
+### Testen
+  
+Spricht NOKOlino, wenn die Taste gedrückt wird? Dann sieht es gut aus. Wird die Taste dauerhaft gedrückt, so sollte NOKOlino auch ununterbrochen quatschen. Ist dem nicht so, so sollte, wie bei [Der ATTiny](Attiny) beschrieben, *maxInput* in Zeile **49** auf 50 oder höher gesetzt werden. Soll es nicht beim Breadboard bleiben, nicht vergessen, den Wert wieder auf 1 herab zu setzen.  
+  
 ## Fertig  
 
 Naja, fast. Nun muss NOKOlino noch alltagstauglich gemacht werden. Wie das geht, wird in den nächsten Kapiteln beschrieben, beginnend mit der technischen [Bauanleitung](https://github.com/NikolaiRadke/NOKOlino/wiki/NOKOlino_Technik)  
