@@ -12,5 +12,7 @@ Die Platinen Können mit einer **Schere** oder **Seitenschneider** und einer **F
   
 Nach dem Einschalten funktioniert natürlich alles. Jetzt kann dieses Spielwerk noch in eine Hülle. Dazu könnte eine ausgediente Spieluhr dienen, um ihr neues Leben einzuhauchen, oder eben, wie hier, in ein knuddeliges Monsterkostüm genährt werden.  
   
+Das ist die letzte Gelegenheit, noch einmal die **Firmware** anzupassen. Wurde für ein Steckbrett-Prototypen in Zeile **49** *maxInput auf 50 gesetzt? Dann ist es an der Zeit, den Wert wieder auf 1 zu setzten!  
+  
 Weiter geht es mit [Bauanleitung Monster](NOKOlino_Huelle).  
 
