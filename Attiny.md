@@ -50,7 +50,7 @@ Jetzt fehlt noch der entsprechende Sketch. Es liegen zwei Programme vor **NOKOli
 Die Software ist mit meines Erachtens monstertypischen Voreinstellungen ausgerüstet. Wichtig wäre nur ein Schritt:
   
 1. ATtiny-Modell in Zeile **32** und **33** auswählen (ATtiny85 ist voreingestellt).  
-2. (Optional) Soll NOKOlino erst als Steckbrett ausgetestet werden, so sollte in Zeile **49** der Wert *maxInput* von 1 auf etwa 100 heraufgesetzt werden, da auf so einem Brett schnell Störungen eingefangen werden können.  
+2. (Optional) Soll NOKOlino erst als Steckbrett ausgetestet werden, so sollte in Zeile **49** der Wert *maxInput* von 1 auf etwa 50 heraufgesetzt werden, da auf so einem Brett schnell Störungen eingefangen werden können.  
 3. (Optional) Sprachintervall in Zeile **30** einstellen (10 = 10 Minuten ist voreingestellt).
 4. (Optional) Batteriewarnung deaktivieren in Zeile **39**.  
 5. Sketch hochladen.  
