@@ -3,7 +3,7 @@ Im Laufe der Zeit gibt es immer kleine Änderungen - naja, Fehlerkorrekturen, od
 Die Änderungen an der Software werden ja bereits dokumentiert: https://github.com/NikolaiRadke/NOKOlino/blob/master/NEWS.md
 
 ## 2018
-* **13.01.2018** Unterstützung für das 32MBit JQ6500-Modul hinzugefügt.  
+* **13.01.2018** Unterstützung für das 32MBit JQ6500-Modul hinzugefügt. Ungetestet - das Modul ist noch unterwegs aus China...   
 * **11.01.2018** Fehlerkorrekturen:  
   * Es werden 2 **M2**-Schrauben verwendet, statt 2 **M3**-Schrauben.  
   * [Teil 1: Hauptplatine](1_NOKOlino_Platine): Der **Lautsprecherausgang** des **MP3-Moduls** war falsch markiert,sie liegen an **Pin 16 (+), Pin 15 (-)**, nicht an **Pin 16 (+), Pin 14 (-)**.  
