@@ -1,6 +1,6 @@
 # MP3s aufspielen
 
-Nun werden die 70 Sprachdateien auf das Modul geladen. Je nachdem, welche Modulversion vorhanden ist, gibt es folgende Verzeichnisse. Für die **1 MByte**-Variante (meistens grün) sind die MP3s im Verzeichnis [mp3_8MBit](https://github.com/NikolaiRadke/NOKOlino/tree/master/mp3/mp3_8MBit) vorgesehen, für die **2 MByte**-Variante das Verzeichnis [mp3_16Mbit](https://github.com/NikolaiRadke/NOKOlino/tree/master/mp3/mp3_16MBit).  
+Nun werden die 70 Sprachdateien auf das Modul geladen. Je nachdem, welche Modulversion vorhanden ist, gibt es folgende Verzeichnisse. Für die **1 MByte**-Variante (meistens grün) sind die MP3s im Verzeichnis [mp3_8MBit](https://github.com/NikolaiRadke/NOKOlino/tree/master/mp3/mp3_8MBit) vorgesehen, für die **2 MByte**-Variante das Verzeichnis [mp3_16Mbit](https://github.com/NikolaiRadke/NOKOlino/tree/master/mp3/mp3_16MBit) und für die neue **4 Mbyte**-Variante das Verzeichnis [mp3_32Mbit](https://github.com/NikolaiRadke/NOKOlino/tree/master/mp3/mp3_32MBit)
   
 ### Windows  
   
@@ -25,7 +25,7 @@ Für Linux gibt es im Verzeichnis [linux_uploader](https://github.com/NikolaiRad
 2. Wenn nicht, muss es selbst kompiliert werden. Dazu einfach ``` make ``` eingeben. 
 3. Noch einmal testen.
 4. Das JQ6500-Modul mit einem Micro-USB-Kabel am System verbinden.  
-5. Die MP3s mit dem Kommando ``` ./jq6500 -f ../mp3/mp3_16MBit/* ```(2 MByte-Module)  oder ``` ./jq6500 -f ../mp3/mp3_8MBit/* ``` (1 MByte-Module) aufspielen.    
+5. Die MP3s mit dem Kommando ``` ./jq6500 -f ../mp3/mp3_16MBit/* ```(2 MByte-Module),  ``` ./jq6500 -f ../mp3/mp3_8MBit/* ``` (1 MByte-Module) oder ``` ./jq6500 -f ../mp3/mp3_32MBit/* ``` (4 MByte-Module) aufspielen.    
 
 ### Mac
 Das konnte ich mangels Hardware leider noch nicht testen, sollte aber wie unter **Linux** ablaufen
