@@ -16,6 +16,6 @@ Verwendete Ressourcen:
 
 - **Arduino Board und IDE** - [www.arduino.cc](http://www.arduino.cc)  
 - **ATtiny Core** - [David A. Mellis](https://github.com/damellis)  
-- **JQ6500 Uploader** - [Max Reinhard](http://chiselapp.com/user/rmax/repository/jq6500/home)  
+- **JQ6500 Uploader** - [Reinhard Max](https://chiselapp.com/user/rmax/repository/jq6500/home)  
 - **Hülleninspiration - Ninni** - [RevoluzZa Blog](http://blog.revoluzzza.com/2009/02/25/tutorial-hopw-to-sew-a-revoluzzzionary-monster-wie-man-ein-revoluzzzionares-monster-naht/)  
 - **VCC messen** - [Tim on mikrocontroller.net](https://www.mikrocontroller.net/topic/315667)  
