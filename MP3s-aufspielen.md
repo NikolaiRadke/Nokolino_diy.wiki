@@ -15,7 +15,10 @@ Hier ergibt sich eine Besonderheit: Sobald NOKO eingesteckt wird, öffnet das MP
 Nun werden die Dateien hochgeladen, was anhand eines Fortschrittsbalkens extrem eindrucksvoll dargestellt wird.
 Anschließend kann das Fenster geschlossen werden. Fertig.
   
-[James Sleeman](https://github.com/sleemanj) hat ein [kurzes Video](http://sparks.gogo.co.nz/jq6500/index.html) erstellt, um den chinesischen Kopiervorgang zu veranschaulichen.
+[James Sleeman](https://github.com/sleemanj) hat ein [kurzes Video](http://sparks.gogo.co.nz/jq6500/index.html) erstellt, um den chinesischen Kopiervorgang zu veranschaulichen.  
+
+**Achtung**  
+Manchmal kann es vorkommen, dass dieses Programm nicht auf dem Modul enthalten ist. In diesem Falle ist das Modul für Windows-Nutzer leider wertlos (vorerst, bis eine Lösung gefunden wurde). Wendet Euch an mich, ich habe immer ein paar bespielte Module im Regal.  
   
 ### Linux  
   
