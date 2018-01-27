@@ -30,7 +30,7 @@ Für Linux gibt es im Verzeichnis [linux_uploader](https://github.com/NikolaiRad
 4. Das JQ6500-Modul mit einem Micro-USB-Kabel am System verbinden.  
 5. Die MP3s mit einem der folgenden Kommandos aufspielen:  
   ``` ./jq6500 -f ../mp3/mp3_8MBit/* ``` (1 MByte-Module)  
-  ``` ./jq6500 -f ../mp3/mp3_16MBit/* ```(2 MByte-Module)  
+  ``` ./jq6500 -f ../mp3/mp3_16MBit/* ``` (2 MByte-Module)  
   ``` ./jq6500 -f ../mp3/mp3_32MBit/* ``` (4 MByte-Module)   
 
 ### Mac
