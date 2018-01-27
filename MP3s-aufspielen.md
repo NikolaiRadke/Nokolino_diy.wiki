@@ -28,7 +28,10 @@ Für Linux gibt es im Verzeichnis [linux_uploader](https://github.com/NikolaiRad
 2. Wenn nicht, muss es selbst kompiliert werden. Dazu einfach ``` make ``` eingeben. 
 3. Noch einmal testen.
 4. Das JQ6500-Modul mit einem Micro-USB-Kabel am System verbinden.  
-5. Die MP3s mit dem Kommando ``` ./jq6500 -f ../mp3/mp3_16MBit/* ```(2 MByte-Module),  ``` ./jq6500 -f ../mp3/mp3_8MBit/* ``` (1 MByte-Module) oder ``` ./jq6500 -f ../mp3/mp3_32MBit/* ``` (4 MByte-Module) aufspielen.    
+5. Die MP3s mit einem der folgenden Kommandos aufspielen:  
+  ``` ./jq6500 -f ../mp3/mp3_16MBit/* ```(2 MByte-Module)
+  ``` ./jq6500 -f ../mp3/mp3_8MBit/* ``` (1 MByte-Module)  
+  ``` ./jq6500 -f ../mp3/mp3_32MBit/* ``` (4 MByte-Module)  
 
 ### Mac
 Das konnte ich mangels Hardware leider noch nicht testen, sollte aber wie unter **Linux** ablaufen
