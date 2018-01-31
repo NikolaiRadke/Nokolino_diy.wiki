@@ -37,7 +37,7 @@ Gibt es auch zum [Runterladen](https://github.com/NikolaiRadke/NOKOlino/blob/mas
 **2** M3 Muttern  
 **-** Schaltlitze in diversen Farben, 0,22mm², ggf. starres Kabel für feste Brücken  
 **-** Montageband  
-**-** Klebstoff  
+**-** Klebstoff (z.B. UHU Endfest 300)  
 **-** Isolierband  
 **-** Etwas Schmirgelpapier  
 **-** Optional: Schaumgummi 6,2x5,9cm, ca. 1cm dick  
