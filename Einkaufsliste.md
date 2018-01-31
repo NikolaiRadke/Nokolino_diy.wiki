@@ -33,10 +33,11 @@ Gibt es auch zum [Runterladen](https://github.com/NikolaiRadke/NOKOlino/blob/mas
 **1** Klebeschelle  
 **2** Kabelbinder  
 **1** Netzteil, USB, 5V 1A  
-**2-4** M2x8 Senkkopf-Schrauben mit Muttern 
+**2** M2 Senkkopf-Schrauben  
+**2** M2 Muttern  
 **-** Schaltlitze in diversen Farben, 0,22mm², ggf. starres Kabel für feste Brücken  
 **-** Montageband  
-**-** Klebstoff (z.B. UHU Endfest 300)  
+**-** Klebstoff, z.B. UHU Endfest 300
 **-** Isolierband  
 **-** Etwas Schmirgelpapier  
 **-** Optional: Schaumgummi 6,2x5,9cm, ca. 1cm dick  
