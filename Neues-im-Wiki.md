@@ -5,7 +5,7 @@ Die Änderungen an der Software werden ja bereits dokumentiert: https://github.c
 ## 2018
 * **27.01.2018** Und nochmal für Firmware 1.0-270118. Der ATtiny muss nicht mehr ausgewählt werden.  
 * **26.01.2018** Das Wiki wurde für die neue Firmware 1.0-260118 angepasst. NOKOlino lässt sich nun einfacher konfigurieren.  
-* **13.01.2018** Unterstützung für das 32MBit JQ6500-Modul hinzugefügt.  
+* **13.01.2018** Unterstützung für das 32MBit JQ6500-Modul und ein erweitertes Sprachset hinzugefügt.  
 * **11.01.2018** **Fehlerkorrekturen:**    
   * Es werden 2 **M2**-Schrauben statt 2 **M3**-Schrauben verwendet.  
   * [Teil 1: Hauptplatine](1_NOKOlino_Platine): Der **Lautsprecherausgang** des **MP3-Moduls** war falsch markiert,sie liegen an **Pin 16 (+), Pin 15 (-)**, nicht an **Pin 16 (+), Pin 14 (-)**.  
