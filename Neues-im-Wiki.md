@@ -3,6 +3,7 @@ Im Laufe der Zeit gibt es immer kleine Änderungen - naja, Fehlerkorrekturen, od
 Die Änderungen an der Software werden ja bereits dokumentiert: https://github.com/NikolaiRadke/NOKOlino/blob/master/NEWS.md
 
 ## 2018
+* **22.02.2018** NOKOlinos Vorstellung im Make Magazin wird hier gezeigt.  
 * **27.01.2018** Und nochmal für Firmware 1.0-270118. Der ATtiny muss nicht mehr ausgewählt werden.  
 * **26.01.2018** Das Wiki wurde für die neue Firmware 1.0-260118 angepasst. NOKOlino lässt sich nun einfacher konfigurieren.  
 * **13.01.2018** Unterstützung für das 32MBit JQ6500-Modul und ein erweitertes Sprachset hinzugefügt.  
