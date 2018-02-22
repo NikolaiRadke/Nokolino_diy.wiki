@@ -4,4 +4,4 @@ Nachdem NOKO im Make-Magazin als vierteilige Reihe und als Sonderheft erschienen
 Wer Interesse hat, kann sich gerne auf der Heise-Homepage umsehen.  
 
 ### (4/2016) Erschaffe ein Monster!  
-![Make 1/2018](http://www.nikolairadke.de/NOKOlino/make.jpg)![Make 1/2018](http://www.nikolairadke.de/NOKO/nokolino_make.jpg)    
+![Make 1/2018](http://www.nikolairadke.de/NOKOlino/make.jpg)![Make 1/2018](http://www.nikolairadke.de/NOKOlino/nokolino_make.jpg)    
