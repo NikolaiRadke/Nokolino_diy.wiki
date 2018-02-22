@@ -11,7 +11,7 @@ an alle Leute, die bei der Entwicklung mitgeholfen haben:
   
 Und an die Communitiy für Verbesserungen und Fehlerkorrekturen:  
   
-* **"Brickhub** für Fehlerkorrekturen.  
+* **"Brickhub"** für Fehlerkorrekturen.  
 
 Verwendete Ressourcen:  
 
