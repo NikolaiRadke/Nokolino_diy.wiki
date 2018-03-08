@@ -24,7 +24,7 @@ Manchmal kann es vorkommen, dass dieses Programm nicht auf dem Modul enthalten i
   
 Für Linux gibt es im Verzeichnis [linux_uploader](https://github.com/NikolaiRadke/NOKOlino/tree/master/linux_uploader) ein praktisches **Kommandozeilen-Tool** von [Reinhard Max](https://chiselapp.com/user/rmax/repository/jq6500/home) und liegt bereits kompilliert (64 Bit) vor. Das Tools ist OpenSource, aber es ist auch *Beerware* :-). Sein Programmierer ist durstig...  
   
-1. Testen, ob ``` ./JQ6500 ``` läuft.  
+1. Testen, ob ``` ./jq6500 ``` läuft.  
 2. Wenn nicht, muss es selbst kompiliert werden. Dazu einfach ``` make ``` eingeben. 
 3. Noch einmal testen.
 4. Das JQ6500-Modul mit einem Micro-USB-Kabel am System verbinden.  
