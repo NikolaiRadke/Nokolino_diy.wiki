@@ -30,6 +30,15 @@ Verbindung trennen und den Arduino wie folgt mit dem ATtiny verbinden, dabei den
   
 ![ATTINY-ARDUINO](http://www.nikolairadke.de/NOKOlino/attiny_steckplatine3.png)  
 
+**Hinweis für den Arduino Mega**  
+Bei den großen Brüdern gilt eine andere Pinbelegung:
+
+*Tiny  -> Mega* 
+Pin 1 -> Pin 53 | Pin 8 -> 5V
+Pin 2 -> leer   | Pin 7 -> Pin 52
+Pin 3 -> leer   | Pin 6 -> Pin 50
+Pin 4 -> GND    | Pin 5 -> Pin 51
+
 ### Bootloader flashen  
   
 Der ATtiny benötigt einen Bootloader, um starten zu können. Dabei wird auch die Frequenz festgelegt. NOKOlinos ATtiny läuft mit 8 Mhz und dem internen Taktgeber.  
