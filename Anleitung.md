@@ -8,3 +8,5 @@ Die Anleitung wurde mit [Scribus](http://www.scribus.net/) erstellt. Anleitung, 
 [NOKOlino/manual/scribus](https://github.com/NikolaiRadke/NOKOlino/tree/master/manual/scribus)  
   
 Da ich Scribus nur selten benutze, habe ich es auch nur wenig verstanden. Meine Vorlagen sind grenzwertig, aber das Ergebnis brauchbar. Ich bitte um Nachsicht. Verbesserungsvorschläge sind natürlich gerne gesehen.
+
+Die zweite Datei, [NOKOlino_deutsch_2in1.pdf](https://github.com/NikolaiRadke/NOKOlino/blob/master/manual/NOKOlino_deutsch_2in1.pdf), ist zum platzsparenden Drucken einer A5-Anleitung vorgesehen und entsprechend sortiert. Beidseitig mit "kurzer Rand" mit zwei Seiten auf einer ausdrucken, falten, tackern oder binden. Fertig.  
