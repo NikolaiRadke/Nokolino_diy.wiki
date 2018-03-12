@@ -33,11 +33,13 @@ Verbindung trennen und den Arduino wie folgt mit dem ATtiny verbinden, dabei den
 **Hinweis für den Arduino Mega**  
 Bei den großen Brüdern gilt eine andere Pinbelegung:
 
-*Tiny  -> Mega* 
+```
+Tiny  -> Mega 
 Pin 1 -> Pin 53 | Pin 8 -> 5V
 Pin 2 -> leer   | Pin 7 -> Pin 52
 Pin 3 -> leer   | Pin 6 -> Pin 50
 Pin 4 -> GND    | Pin 5 -> Pin 51
+```  
 
 ### Bootloader flashen  
   
