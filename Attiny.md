@@ -40,6 +40,7 @@ Pin 2 -> leer   | Pin 7 -> Pin 52
 Pin 3 -> leer   | Pin 6 -> Pin 50
 Pin 4 -> GND    | Pin 5 -> Pin 51
 ```  
+Bei manchen **Klonen** wird *Pin 1* nicht mit *Pin 53* verbunden, sondern mit *Pin 10*. Ausprobieren.   
 
 ### Bootloader flashen  
   
