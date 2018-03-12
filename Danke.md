@@ -6,12 +6,13 @@ an alle Leute, die bei der Entwicklung mitgeholfen haben:
 * **Meine Mutter** für Hinweise zur Monsterhülle.  
 * **Nora Lindner** für Näharbeit und Hüllenkonstruktion sowie Sprach- und Rechtschreibkorrekuren.  
 * **Carsten Caniglia** für NOKOlinos (und NOKOs) Stimme. Hier ist seine [Homepage](https://filmmakers.de/carsten-caniglia).  
-* **Thomas Stolt** für die Entwicklung der kommenden Platine.  
+* **Thomas Stolt** für die Entwicklung der Platine.  
 * **Helga Hanssen** vom Make Magazin für die Vorstellung im Heise-Ticker und im Magazin.  
   
 Und an die Communitiy für Verbesserungen und Fehlerkorrekturen:  
   
 * **"Brickhub"** für Fehlerkorrekturen.  
+* **"mettmaniac** für Hinweise, wie der ATtiny mit einem Arduino Mega bespielt werden kann.  
 
 Verwendete Ressourcen:  
 
