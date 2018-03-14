@@ -31,7 +31,7 @@ Für Linux gibt es im Verzeichnis [linux_uploader](https://github.com/NikolaiRad
 5. Die MP3s mit einem der folgenden Kommandos aufspielen:  
   ``` ./jq6500 -f ../mp3/mp3_8MBit/* ``` (1 MByte-Module)  
   ``` ./jq6500 -f ../mp3/mp3_16MBit/* ``` (2 MByte-Module)  
-  ``` ./jq6500 -f ../mp3/mp3_32MBit/* ``` (4 MByte-Module)   
+  ``` ./jq6500 ../mp3/mp3_32MBit/* ``` (4 MByte-Module)   
 
 ### Mac
 Das konnte ich mangels Hardware leider noch nicht testen, sollte aber wie unter **Linux** ablaufen
