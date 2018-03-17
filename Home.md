@@ -1,6 +1,6 @@
 # NOKOlino
 
-Stand: 12.03.2018: [Neues im Wiki](https://github.com/NikolaiRadke/NOKOlino/wiki/Neues-im-Wiki) 
+Stand: 17.03.2018: [Neues im Wiki](https://github.com/NikolaiRadke/NOKOlino/wiki/Neues-im-Wiki) 
 
 **Hey Du! Komm mal her!**  
 So wie sein großer Bruder NOKO spricht NOKOlino frech und fröhlich mit seiner Umgebung. Aber im Gegensatz zu NOKO ist er eigensinniger - kein Radio, kein Display, kein Schnickschnack. Nur ein Ein- und Ausschalter sowie ein großer Button. Dafür ist er klein, gibt ab und an Kommentare von sich, kann tagelang aktiv bleiben und ist, im Gegensatz zu seinem großen Bruder, sehr leicht zu bauen.
