@@ -3,6 +3,7 @@ Im Laufe der Zeit gibt es immer kleine Änderungen - naja, Fehlerkorrekturen, od
 Die Änderungen an der Software werden ja bereits dokumentiert: https://github.com/NikolaiRadke/NOKOlino/blob/master/NEWS.md
 
 ## 2018
+* **17.03.2018** JQ6500-rescue-tool für Module ohne Software wurde im Wiki hinzugefügt.  
 * **12.03.2018** Die Flash-Anleitung für den ATtiny wurde um die Arduino Mega-Reihe ergänzt.  
 * **22.02.2018** NOKOlinos Vorstellung im Make Magazin wird hier gezeigt.  
 * **27.01.2018** Und nochmal für Firmware 1.0-270118. Der ATtiny muss nicht mehr ausgewählt werden.  
