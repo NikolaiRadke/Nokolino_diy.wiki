@@ -4,7 +4,7 @@ Nun werden die 70 Sprachdateien auf das Modul geladen. Je nachdem, welche Modulv
   
 ### Linux  
   
-Für Linux gibt es im Verzeichnis [linux_uploader](https://github.com/NikolaiRadke/NOKOlino/tree/master/linux_uploader) ein praktisches **Kommandozeilen-Tool** von [Reinhard Max](https://chiselapp.com/user/rmax/repository/jq6500/home) und liegt bereits kompiliert (64 Bit) vor. Das Tools ist OpenSource, aber es ist auch *Beerware* :-). Sein Programmierer ist durstig...  
+Für Linux gibt es im Verzeichnis [linux_uploader](https://github.com/NikolaiRadke/NOKOlino/tree/master/linux_uploader) ein praktisches **Kommandozeilen-Tool** von [Reinhard Max](https://chiselapp.com/user/rmax/repository/jq6500/home) und liegt bereits kompiliert (x86_64) vor. Das Tools ist OpenSource, aber es ist auch *Beerware* :-). Sein Programmierer ist durstig...  
   
 1. Testen, ob ``` ./jq6500 ``` läuft und das Modul gefunden wird.  
 2. Wenn nicht, muss es selbst kompiliert werden. Dazu einfach ``` make ``` eingeben. 
@@ -35,10 +35,8 @@ Anschließend kann das Fenster geschlossen werden. Fertig.
 
 Als heitere Idee fehlt auf den allermeisten Modulen die Oberfläche. Sie manuell im Internet zu suchen und zu starten wird nicht funktionieren, sie muss auf dem Modul liegen. Wer Linux zur Verfügung hat, sollte wie im oberen Abschnitt verfahren. Wem ein modernes Betriebsystem (hihihi) nicht vergönnt ist, für den habe ich ein Mini-Linux erstellt.  
   
-Im Verzeichnis [linux_uploader](https://github.com/NikolaiRadke/NOKOlino/tree/master/linux_uploader) befindet sich das **ISO-Image** *jq6500.iso*, mit dem ein bootfähiger USB-Stick erstellt werden kann.  
+Im Repository [JQ6500-rescue-tool](https://github.com/NikolaiRadke/JQ6500-rescue-tool) stelle ich ein kleines (ca. 20MB), bootfähiges **ISO-Image** bereit (BIOS und UEFI), um eine CDROM, DVD oder einen USB-Stick zu erstellen und mit nur einem Tastendruck die fehlende Software auf das Modul zu spielen.
   
-MEHR FOLGT IN KÜRZE
-
 ### Mac
 Das konnte ich mangels Hardware leider noch nicht testen, sollte aber wie unter **Linux** ablaufen
 
