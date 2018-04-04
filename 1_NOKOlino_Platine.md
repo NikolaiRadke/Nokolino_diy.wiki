@@ -18,7 +18,7 @@ Als nächstes werden die **Unterbrechungen** auf den Streifen gemacht sowie komm
 
 Nun geht es um die Wurst! Die **Bauteile** werden auf die Platine gelötet, der **Lautsprecher** verbunden und die **Verbindungen** angelötet. Anschließend wird die Unterseite bzw. Lötseite mit **Schmirgelpapier** etwas geschliffen, damit keine Spitzen die später darunter liegenden Bauteile beschädigen können.  
 
-![NOKOlino Hauptplatine Schema](http://www.nikolairadke.de/NOKOlino/NOKOlino_mitte_wiki2.png)  
+![NOKOlino Hauptplatine Schema](http://www.nikolairadke.de/NOKOlino/NOKOlino_mitte_wiki_3.png)  
   
 **Optional:** Auf der Oberseite kann nun **doppelseitiges Klebeband** geklebt werden. Frei gelassen werden dabei der Lautsprecher und die vier Ecken der Tasten. Dort kann später eine **Schaumgummiplatte** mit entsprechenden **Aussparungen** zur haptischen Verbessuerung geklebt werden, außerdem dient das Klebeband der Klangverbesserung um einen akustischen Kurzschluss zu vermeiden.  
   
