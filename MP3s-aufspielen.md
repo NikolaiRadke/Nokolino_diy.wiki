@@ -1,6 +1,6 @@
 # MP3s aufspielen
 
-Nun werden die 70 Sprachdateien auf das Modul geladen. Je nachdem, welche Modulversion vorhanden ist, gibt es folgende Verzeichnisse. Für die **1 MByte**-Variante (meistens grün) sind die MP3s im Verzeichnis [mp3_8MBit](https://github.com/NikolaiRadke/NOKOlino/tree/master/mp3/mp3_8MBit) vorgesehen, für die **2 MByte**-Variante das Verzeichnis [mp3_16Mbit](https://github.com/NikolaiRadke/NOKOlino/tree/master/mp3/mp3_16MBit) und für die neue **4 Mbyte**-Variante das Verzeichnis [mp3_32Mbit](https://github.com/NikolaiRadke/NOKOlino/tree/master/mp3/mp3_32MBit).
+Nun werden die Sprachdateien auf das Modul geladen. Je nachdem, welche Modulversion vorhanden ist, gibt es folgende Verzeichnisse. Für die **1 MByte**-Variante (meistens grün) sind die MP3s im Verzeichnis [male/mp3_8MBit](https://github.com/NikolaiRadke/NOKOlino/tree/master/mp3/male/mp3_8MBit) vorgesehen, für die **2 MByte**-Variante das Verzeichnis [male/mp3_16Mbit](https://github.com/NikolaiRadke/NOKOlino/tree/master/mp3/male/mp3_16MBit) und für die neue **4 Mbyte**-Variante das Verzeichnis [male/mp3_32Mbit](https://github.com/NikolaiRadke/NOKOlino/tree/master/mp3/male/mp3_32MBit). Alles samt männliche Sets, aber es gibt auch für **4 MByte**-Module eine weibliches Sprachset im Verzeichnis [female/mp3_32MBit](https://github.com/NikolaiRadke/NOKOlino/tree/master/mp3/female/mp3_32MBit).  
   
 ### Linux  
   
@@ -11,9 +11,10 @@ Für Linux gibt es im Verzeichnis [linux_uploader](https://github.com/NikolaiRad
 3. Noch einmal testen.
 4. Das JQ6500-Modul mit einem Micro-USB-Kabel am System verbinden.  
 5. Die MP3s mit einem der folgenden Kommandos aufspielen:  
-  ``` ./jq6500 -f ../mp3/mp3_8MBit/* ``` (1 MByte-Module)  
-  ``` ./jq6500 -f ../mp3/mp3_16MBit/* ``` (2 MByte-Module)  
-  ``` ./jq6500 ../mp3/mp3_32MBit/* ``` (4 MByte-Module)   
+  ``` ./jq6500 -f ../mp3/male/mp3_8MBit/* ``` (1 MByte-Module, männlich)  
+  ``` ./jq6500 -f ../mp3/male/mp3_16MBit/* ``` (2 MByte-Module, männlich)  
+  ``` ./jq6500 ../mp3/male/mp3_32MBit/* ``` (4 MByte-Module, männlich)   
+  ``` ./jq6500 ../mp3/female/mp3_32MBit/* ``` (4 MByte-Module, weiblich)   
 
 ### Windows (8MBit und 16MBit-Varianten)  
   
