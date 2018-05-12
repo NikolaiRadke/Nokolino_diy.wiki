@@ -6,13 +6,13 @@ Zunächst möchte ich darauf hinweisen, dass wie jeder NOKO auch jeder NOKOlino 
   
 Ich freue mich über jede Art von Verbesserungsvorschlägen, zum Beispiel  
 * **Bessere Programmierung**: Stromsparmöglichkeiten, schnellere Codeausführung, Korrektur unsinniger Abschnitte undundund. Aber bitte fair bleiben. Ich bin kein Profi.  
-* **Hardwaredesign**: Bessere Module, vereinfachte Bauabläufe und auch hier eine gedruckte Schaltung. Das wäre großartig!  
+* **Hardwaredesign**: Bessere Module vereinfachte Bauabläufe. Das wäre hilfreich.  
 * **Fehlerkorrekturen**: Her damit!  
 * **Neuentwürfe**: **GitHub** hat den entscheidenden Vorteil, ein Projekt **forken** zu können. Nur zu! NOKOlino ist Open Source.   
 
 ### Was benötigt wird  
   
-* **Neue Sprachsets**: Weiblich, auf Englisch, Französisch, Türkisch, Platt, Portugriechisch, Alkoholisch, was auch immer. Nur nicht zu obszön.  
+* **Neue Sprachsets**: auf Englisch, Französisch, Türkisch, Platt, Portugriechisch, Alkoholisch, was auch immer. Nur nicht zu obszön.  
 * **Übersetzungen**: Das Wiki kann gerne in alle erdenklichen Sprachen übersetzt werden. Das Gleiche gilt für die Anleitung.  
 
 ### Ausblick  
