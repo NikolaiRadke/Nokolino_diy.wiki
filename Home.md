@@ -1,6 +1,6 @@
 # NOKOlino
 
-Stand: 11.05.2018: [Neues im Wiki](https://github.com/NikolaiRadke/NOKOlino/wiki/Neues-im-Wiki)   
+Stand: 11.05.2018 - [Neues im Wiki](https://github.com/NikolaiRadke/NOKOlino/wiki/Neues-im-Wiki)   
 Das neue weibliche Sprachset für NOKOlina, NOKOlinos freche Schwester, ist fertig.    
   
 **Hey Du! Komm mal her!**  
