@@ -10,11 +10,12 @@ Für Linux gibt es im Verzeichnis [linux_uploader](https://github.com/NikolaiRad
 2. Wenn nicht, muss es selbst kompiliert werden. Dazu einfach ``` make ``` eingeben. 
 3. Noch einmal testen.
 4. Das JQ6500-Modul mit einem Micro-USB-Kabel am System verbinden.  
-5. Die MP3s mit einem der folgenden Kommandos aufspielen:  
-  ``` ./jq6500 -f ../mp3/male/mp3_8MBit/* ``` (1 MByte-Module, männlich)  
-  ``` ./jq6500 -f ../mp3/male/mp3_16MBit/* ``` (2 MByte-Module, männlich)  
-  ``` ./jq6500 ../mp3/male/mp3_32MBit/* ``` (4 MByte-Module, männlich)   
-  ``` ./jq6500 ../mp3/female/mp3_32MBit/* ``` (4 MByte-Module, weiblich)   
+5. Mit dem Kommando ``` ./jq6500 -S ``` zeigt das Tool die Speichergröße an.  
+6. Die MP3s mit einem der folgenden Kommandos aufspielen:  
+  ``` ./jq6500 -f -W ../mp3/male/mp3_8MBit/* ``` (1 MByte-Module, männlich)  
+  ``` ./jq6500 -f -W ../mp3/male/mp3_16MBit/* ``` (2 MByte-Module, männlich)  
+  ``` ./jq6500 -W ../mp3/male/mp3_32MBit/* ``` (4 MByte-Module, männlich)   
+  ``` ./jq6500 -W ../mp3/female/mp3_32MBit/* ``` (4 MByte-Module, weiblich)   
 
 ### Windows (8MBit und 16MBit-Varianten)  
   
