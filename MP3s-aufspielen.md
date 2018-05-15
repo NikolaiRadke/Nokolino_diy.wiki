@@ -17,7 +17,7 @@ Für Linux gibt es im Verzeichnis [linux_uploader](https://github.com/NikolaiRad
   ``` ./jq6500 -W ../mp3/male/mp3_32MBit/* ``` (4 MByte-Module, männlich)   
   ``` ./jq6500 -W ../mp3/female/mp3_32MBit/* ``` (4 MByte-Module, weiblich)   
 
-### Windows (8MBit und 16MBit-Varianten)  
+### Windows  
   
 Hier ergibt sich eine Besonderheit: Sobald NOKO eingesteckt wird, öffnet das MP3-Modul eine **Benutzeroberfläche**, mit der einfach Dateien kopiert werden können. Sehr praktisch. Aber leider auf Chinesisch...   
 1. Zweiten Tabulator anwählen.  
