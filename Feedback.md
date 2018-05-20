@@ -4,7 +4,8 @@ Bisher ist noch nicht viel passiert, das Wiki wurde ja erst am 03.01.2018 veröf
   
 Eine Platine zum (noch) leichteren Zusammenbau ist dank Community fertig!  
   
-Das Bild haben mit *Beate und Michael Lahm* zugeschickt. Toll geworden, ne?
+Das Bild haben mit *Beate und Michael Lahm* zugeschickt. Toll geworden, ne?  
+  
 ![BeateundMichael](https://www.nikolairadke.de/NOKOlino/beateundmichael.png)  
   
 [Danksagungen](Danke)  
