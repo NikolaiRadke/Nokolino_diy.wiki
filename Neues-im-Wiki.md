@@ -4,6 +4,7 @@ Die Änderungen an der Software werden ja bereits dokumentiert: [NEWS](https://g
 
 ## 2018
 
+* **20.05.2018** Ein Feedback-Bild eines NOKOlinos kann bewundert werden.  
 * **11.05.2018** Das neue weibliche Sprachset ist fertig. Wer mag, kann sich nun eine NOKOlina bauen.  
 * **17.03.2018** JQ6500-rescue-tool für Module ohne Software wurde im Wiki hinzugefügt.  
 * **12.03.2018** Die Flash-Anleitung für den ATtiny wurde um die Arduino Mega-Reihe ergänzt.  
