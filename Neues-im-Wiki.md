@@ -3,7 +3,9 @@ Im Laufe der Zeit gibt es immer kleine Änderungen - naja, Fehlerkorrekturen, od
 Die Änderungen an der Software werden ja bereits dokumentiert: [NEWS](https://github.com/NikolaiRadke/NOKOlino/blob/master/NEWS.md)  
 
 ## 2018
-
+  
+* **28.05.2018** Das Schnittmuster ist nun leichter vom Wiki aus zu finden.  
+* **27.05.2018** NOKOlino bedankt sich bei seinen vielen neuen Freunden von der Maker Faire Berlin!  
 * **24.05.2018** Das 16MBit-Sprachset wurde optimiert. Es sind nun 10 Dateien mehr.  
 * **20.05.2018** Ein Feedback-Bild eines NOKOlinos kann bewundert werden.  
 * **11.05.2018** Das neue weibliche Sprachset ist fertig. Wer mag, kann sich nun eine NOKOlina bauen.  
