@@ -1,13 +1,13 @@
 # NOKOlino
 
+Dieses Wiki bezieht sich auf den NOKOlino für jedermann. Für jene, die eine **gedruckte Schaltung** bevorzugen oder einen Bausatz haben, gibt es das Repository [NOKOlino_2](https://github.com/NikolaiRadke/NOKOlino_2/wiki).
+
 Stand: 28.05.2018 - [Neues im Wiki](https://github.com/NikolaiRadke/NOKOlino/wiki/Neues-im-Wiki)    
   
 **Hey Du! Komm mal her!**  
 So wie sein großer Bruder NOKO spricht NOKOlino frech und fröhlich mit seiner Umgebung. Aber im Gegensatz zu NOKO ist er eigensinniger - kein Radio, kein Display, kein Schnickschnack. Nur ein Ein- und Ausschalter sowie ein großer Button. Dafür ist er klein, gibt ab und an Kommentare von sich, kann tagelang aktiv bleiben und ist, im Gegensatz zu seinem großen Bruder, sehr leicht zu bauen.
 
-Ein gut gepolsteter NOKOlino übersteht auch gut meterhohe Stürze und neugierige (Klein-)Kinderhände - und sollte es gar kein Monster sein, passt ein NOKOlino-Inneres auch hervorragend in eine alte Spieluhr als **Spielwerkersatz**, vielleicht mit anderen Sounds oder Liedern. 
-
-Dieses Wiki bezieht sich auf den NOKOlino für jedermann. Für jene, die eine **gedruckte Schaltung** bevorzugen oder einen Bausatz haben, gibt es das Repository [NOKOlino_2](https://github.com/NikolaiRadke/NOKOlino_2/wiki).  
+Ein gut gepolsteter NOKOlino übersteht auch gut meterhohe Stürze und neugierige (Klein-)Kinderhände - und sollte es gar kein Monster sein, passt ein NOKOlino-Inneres auch hervorragend in eine alte Spieluhr als **Spielwerkersatz**, vielleicht mit anderen Sounds oder Liedern.   
   
 ![NOKOlino stilisiert](http://www.nikolairadke.de/NOKOlino/nokolino_2.png)
   
