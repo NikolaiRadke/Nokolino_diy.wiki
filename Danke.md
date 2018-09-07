@@ -13,6 +13,10 @@ Und an die Communitiy für Verbesserungen und Fehlerkorrekturen:
   
 * **"Brickhub"** für Fehlerkorrekturen.  
 * **"mettmaniac** für Hinweise, wie der ATtiny mit einem Arduino Mega bespielt werden kann.  
+- **Horst Friedrich** - für die Phototransistor-Idee
+- **Daniel Bachfeld** - für die kabellose QI-Idee
+- **Thomas Stolt** - für Fehlerkorrekturen und NOKOlino_2.  
+- **"Nickneck"** - für das "Übersetzen" des JQ6500 Uploaders.  
 
 Verwendete Ressourcen:  
 
