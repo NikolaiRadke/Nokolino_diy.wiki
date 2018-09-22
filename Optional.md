@@ -18,7 +18,7 @@ Ja, das ist ja sehr lustig, NOKOlino nachts unter das Bett gelegt zu bekommen, a
 * 1 Fototransistor **SFH300**  
 * 1 Widerstand **220 kOhm**  
   
-Der **Emitter** das Fototransistors **(langes Bein)**, auf dem Bild - **-** gekennzeichnet wird, mit der Spannung verbunden, der Kollektor mit dem ATtiny und dem **Widerstand**, der wiederum als Spannungsteiler mit GND verlötet wird.  
+Der **Emitter** das Fototransistors **(langes Bein)**, auf dem Bild - **-** gekennzeichnet wird, mit der Spannung verbunden, der Kollektor mit dem ATtiny und dem **Widerstand** R1, der wiederum als Spannungsteiler mit GND verlötet wird.  
   
 Wo der Transistor in NOKOlinos Hülle untergebracht wird, bleibt dem geneigten Schöpfer überlassen. Vielleicht als Nase?  
   
