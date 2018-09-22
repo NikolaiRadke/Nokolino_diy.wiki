@@ -17,8 +17,8 @@ Ja, das ist ja sehr lustig, NOKOlino nachts unter das Bett gelegt zu bekommen, a
   
 * 1 Fototransistor **SFH300**  
 * 1 Widerstand **220k**  
-
-**Folgt in Kürze**  
+  
+![Platine mit Fototransistor](http://www.nikolairadke.de/NOKOlino/mitte_fototransistor.png)
   
 ## NOKOlino kabellos  
   
