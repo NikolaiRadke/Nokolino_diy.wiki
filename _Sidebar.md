@@ -15,7 +15,7 @@
 [Teil 2: Stromversorgung](2_NOKOlino_Stromversorgung)  
 [Teil 3: Abschließende Arbeiten](3_Abschliessende_Arbeiten)  
 [Bauanleitung Monster](NOKOlino_Huelle)  
-Fertig](Fertig)  
+[Fertig](Fertig)  
 [Optionale Features](Optional)  
 [Mitmachen!](Mitmachen)  
 [Feedback](Feedback)  
