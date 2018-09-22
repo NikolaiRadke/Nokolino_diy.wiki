@@ -20,11 +20,11 @@ Ja, das ist ja sehr lustig, NOKOlino nachts unter das Bett gelegt zu bekommen, a
   
 Der **Emitter** das Fototransistors **(langes Bein)**, auf dem Bild - **-** gekennzeichnet wird, mit der Spannung verbunden, der Kollektor mit dem ATtiny und dem **Widerstand** R1, der wiederum als Spannungsteiler mit GND verlötet wird.  
   
+![Platine mit Fototransistor](http://www.nikolairadke.de/NOKOlino/mitte_fototransistor.png)
+  
 Wo der Transistor in NOKOlinos Hülle untergebracht wird, bleibt dem geneigten Schöpfer überlassen. Vielleicht als Nase?  
   
 Die **Software** muss auch noch angepasst werden: Dazu werden die **Kommentarstriche** in **Zeile 65** entfernt.  
-  
-![Platine mit Fototransistor](http://www.nikolairadke.de/NOKOlino/mitte_fototransistor.png)
   
 ## NOKOlino kabellos  
   
