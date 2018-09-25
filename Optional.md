@@ -6,13 +6,13 @@ Das reicht nicht? Na gut. NOKOlino kann tatsächlich erweitert werden. Allerding
   
 ## NOKOlino piept zum Start  
 
-Ist er jetzt an oder nicht? Einige User wünschten sich ein kurzes Signal, wenn NOKOlino nach dem Einschalten bereit ist. Dazu die **Kommentarstriche** in **Zeile 66** entfernen. Fertig. Piep.  
+Ist er jetzt an oder nicht? Einige User wünschten sich ein kurzes Signal, wenn NOKOlino nach dem Einschalten bereit ist. Dazu die **Kommentarstriche** in **Zeile 67** entfernen. Fertig. Piep.  
   
 ## NOKOlino mit Fototransistor
 
 Idee: **Horst Friedrich**  
 Ja, das ist ja sehr lustig, NOKOlino nachts unter das Bett gelegt zu bekommen, aber beim fünften mal wünscht sich auch der gutmütigste Monsterfreund seinen wohlverdienten Schlaf. Dazu braucht es nur zwei kleine, günstige Bauteile, die einfach in die mittlere Platine integriert werden können, und NOKOlino schweigt, sobald es dunkel ist.   
-
+  
 ### Benötigtes Material  
   
 * 1 Fototransistor **SFH300**  
@@ -26,6 +26,11 @@ Wo der Transistor in NOKOlinos Hülle untergebracht wird, bleibt dem geneigten S
   
 Die **Software** muss auch noch angepasst werden: Dazu werden die **Kommentarstriche** in **Zeile 65** entfernt.  
   
+## NOKOlino reagiert im Schlaf  
+  
+Idee: **Thomas Stolt**  
+Nur im Zusammenspiel mit dem **Fototransistor**: Wenn es dunkel ist, gibt NOKOlino einen Laut, wenn sein Knopf gedrückt wird. Dazu die Kommentarstriche in **Zeile 66** entfernen.    
+
 ## NOKOlino kabellos  
   
 Idee: [Daniel Bachfeld (Make:)](https://www.heise.de/mediadaten/make/Die-Macher-2453985.html)  
