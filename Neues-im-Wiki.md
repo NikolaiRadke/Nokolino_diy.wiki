@@ -4,6 +4,7 @@ Die Änderungen an der Software werden ja bereits dokumentiert: [NEWS](https://g
 
 ## 2018
   
+* **25.09.2018** NOKOlino hat optionale Features bekommen.  
 * **28.05.2018** Das Schnittmuster ist nun leichter vom Wiki aus zu finden.  
 * **27.05.2018** NOKOlino bedankt sich bei seinen vielen neuen Freunden von der Maker Faire Berlin!  
 * **24.05.2018** Das 16MBit-Sprachset wurde optimiert. Es sind nun 10 Dateien mehr.  
