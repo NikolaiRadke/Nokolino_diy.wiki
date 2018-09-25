@@ -29,8 +29,10 @@ Die **Software** muss auch noch angepasst werden: Dazu werden die **Kommentarstr
 ## NOKOlino reagiert im Schlaf  
   
 Idee: **Thomas Stolt**  
-Nur im Zusammenspiel mit dem **Fototransistor**: Wenn es dunkel ist, gibt NOKOlino einen Laut, wenn sein Knopf gedrückt wird. Dazu die Kommentarstriche in **Zeile 66** entfernen.    
-
+Nur im Zusammenspiel mit dem **Fototransistor**: Wenn es dunkel ist, gibt NOKOlino einen Laut, wenn sein Knopf gedrückt wird. Dazu die Kommentarstriche in **Zeile 66** entfernen.   
+  
+**Hinweis:** Wer dieses Feature nachträglich einbauen will, muss auch ein aktuelles Sprachset auf dem Modul haben! Also besser neu bespielen.     
+  
 ## NOKOlino kabellos  
   
 Idee: [Daniel Bachfeld (Make:)](https://www.heise.de/mediadaten/make/Die-Macher-2453985.html)  
