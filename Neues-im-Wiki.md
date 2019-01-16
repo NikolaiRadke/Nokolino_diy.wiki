@@ -24,5 +24,5 @@ Die Änderungen an der Software werden ja bereits dokumentiert: [NEWS](https://g
 * **11.01.2018** **Fehlerkorrekturen:**    
   * Es werden 2 **M2**-Schrauben statt 2 **M3**-Schrauben verwendet.  
   * [Teil 1: Hauptplatine](1_NOKOlino_Platine): Der **Lautsprecherausgang** des **MP3-Moduls** war falsch markiert,sie liegen an **Pin 16 (+), Pin 15 (-)**, nicht an **Pin 16 (+), Pin 14 (-)**.  
-  * [Der ATTiny](Attiny):  Hinweise, wie die **Busy**-Auswertung bei einem Breadboard einzustellen ist, wurde hinzugefügt. In diesem Fall sollte in Zeile **49** der Wert von 1 auf 50 oder höher gesetzt werden. Beim Einsetzen in die gelötete Platine muss der Wert wieder auf 1 zurück gesetzt werden.  
+  * [Der ATtiny](Attiny):  Hinweise, wie die **Busy**-Auswertung bei einem Breadboard einzustellen ist, wurde hinzugefügt. In diesem Fall sollte in Zeile **49** der Wert von 1 auf 50 oder höher gesetzt werden. Beim Einsetzen in die gelötete Platine muss der Wert wieder auf 1 zurück gesetzt werden.  
 * **03.01.2018** NOKOlino ist fertig, das Wiki ist am Start!  
