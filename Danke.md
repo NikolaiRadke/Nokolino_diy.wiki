@@ -18,6 +18,7 @@ Und an die Communitiy für Verbesserungen und Fehlerkorrekturen:
 * **Daniel Bachfeld** - für die kabellose QI-Idee.
 * **Thomas Stolt** - für Fehlerkorrekturen und NOKOlino_2.  
 * **"Nickneck"** - für das "Übersetzen" des JQ6500 Uploaders.  
+* **Reinhard May*** - für das Upload-Tool und das Rettungs-Tool.  
 
 Verwendete Ressourcen:  
 
