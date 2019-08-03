@@ -36,15 +36,15 @@ Nur im Zusammenspiel mit dem **Fototransistor**: Wenn es dunkel ist, gibt NOKOli
 ## NOKOlino kabellos  
   
 Idee: [Daniel Bachfeld (Make:)](https://www.heise.de/mediadaten/make/Die-Macher-2453985.html)  
-So ein USB-Port ist doch recht filigran. Einmal drauf getreten und NOKOlino muss in die Monster-OP. Abhilfe schaffen ein **QI-Lademodul** und ein in NOKOlinos Hand liegender **rastender Taster**.  
-
-**Folgt in Kürze**
+So ein USB-Port ist doch recht filigran. Einmal drauf getreten und NOKOlino muss in die Monster-OP. Abhilfe schaffen ein **QI-Lademodul** und ein in NOKOlinos Hand liegender **rastender Taster**. Beim QI-Lademodul kann der Stecker entfernt und die + und --Anschlüsse an die Stelle des USB-Steckers gelötet werden. Fertig.
   
 ## NOKOlino nachträglich bespielen  
   
-Das war ja klar. NOKOlino sollte doch eine NOKOlina sein. Wer keine Lust hat, NOKOlino wieder mühsam zu narkotisieren und Nähte aufzutrennen, kann nun über den USB-Port mit Hilfe eines **Adapters** und eines **dreistufigen Schalters** jederzeit NOKOlinos Gehirn neu bespielen. Irgendwie gruselig.  
+Das war ja klar. NOKOlino sollte doch eine NOKOlina sein. Wer keine Lust hat, NOKOlino wieder mühsam zu narkotisieren und Nähte aufzutrennen, kann nun über den USB-Port mit Hilfe eines **Adapters** jederzeit NOKOlinos Gehirn neu bespielen. Irgendwie gruselig. Dazu braucht es nur ein paar Kabel und einen USB-Stecker. Leider ist der Attiny aufgrund schlechten Hardwaredesigns im Weg, muss also mit **Stiftleisten** leicht erhöht werden. **Achtung**, nun könnten die Kappen für die Buttons zu niedrig sein, ggf. größere Verwenden. 
 
-**Folgt in Kürze**  
+In den **USB-Port** des MP3-Moduls kann nun ein offener **USB-Stecker** gesteckt werden, an dessen D+ und D--Anschluss zwei Kabel zum **externen USB-Port** geführt und in die dafür vorgesehen Löcher verlötet werden. 
+
+Wird beim **Einschalten** gleichzeitg der **Button** gedrückt, so wird NOKOlino in den Upload-Modus versetzt (der eigentlich nichts anderes ist, als eine Endlosschleife mit garnichts...) und das Modul wird vom Computer erkannt. Jetzt kann es neu bespielt werden. Anschließend wird NOKOlino aus- und wieder eingeschaltet und spricht eine neue Sprache. 
 
 ### Und weiter... immer noch?
 
