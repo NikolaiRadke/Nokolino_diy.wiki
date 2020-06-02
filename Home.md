@@ -1,21 +1,23 @@
-# NOKOlino
+# Nokolino
 
-Dieses Wiki bezieht sich auf den NOKOlino für jedermann. Für jene, die eine **gedruckte Schaltung** bevorzugen oder einen Bausatz haben, gibt es das Repository [NOKOlino_2](https://github.com/NikolaiRadke/NOKOlino_2/wiki).
+*** **Achtung, wird gerade überarbeitet** ***
 
-Stand: 03.08.2019 - [Neues im Wiki](https://github.com/NikolaiRadke/NOKOlino/wiki/Neues-im-Wiki)    
+Dieses Wiki bezieht sich auf den Nokolino für jedermann. Für jene, die eine **gedruckte Schaltung** bevorzugen, gibt es das Repository [NOKOlino_2](https://github.com/NikolaiRadke/NOKOlino_2/wiki). Für den erlesenen Kreis der **Bausatzbesitzer** ist dieses Repository [Nokolino](https://github.com/NikolaiRadke/Nokolino/wiki) gedacht.
+
+Stand: 03.08.2019 - [Neues im Wiki](https://github.com/NikolaiRadke/Nokolino_diy/wiki/Neues-im-Wiki)    
   
 **Hey Du! Komm mal her!**  
-So wie sein großer Bruder NOKO spricht NOKOlino frech und fröhlich mit seiner Umgebung. Aber im Gegensatz zu NOKO ist er eigensinniger - kein Radio, kein Display, kein Schnickschnack. Nur ein Ein- und Ausschalter sowie ein großer Button. Dafür ist er klein, gibt ab und an Kommentare von sich, kann tagelang aktiv bleiben und ist, im Gegensatz zu seinem großen Bruder, sehr leicht zu bauen.
+So wie sein großer Bruder Noko spricht Nokolino frech und fröhlich mit seiner Umgebung. Aber im Gegensatz zu Noko ist er eigensinniger - kein Radio, kein Display, kein Schnickschnack. Nur ein Ein- und Ausschalter sowie ein großer Button. Dafür ist er klein, gibt ab und an Kommentare von sich, kann tagelang aktiv bleiben und ist, im Gegensatz zu seinem großen Bruder, sehr leicht zu bauen.
 
-Ein gut gepolsteter NOKOlino übersteht auch gut meterhohe Stürze und neugierige (Klein-)Kinderhände - und sollte es gar kein Monster sein, passt ein NOKOlino-Inneres auch hervorragend in eine alte Spieluhr als **Spielwerkersatz**, vielleicht mit anderen Sounds oder Liedern.   
+Ein gut gepolsteter Nokolino übersteht auch gut meterhohe Stürze und neugierige (Klein-)Kinderhände - und sollte es gar kein Monster sein, passt ein Nokolino-Inneres auch hervorragend in eine alte Spieluhr als **Spielwerkersatz**, vielleicht mit anderen Sounds oder Liedern.   
   
 ![NOKOlino stilisiert](http://www.nikolairadke.de/NOKOlino/nokolino_5.png)
   
 ### Voraussetzungen  
-NOKOlinos Bau nimmt etwa **einen Tag** in Anspruch, das Nähen der Hülle ca. 2 Stunden. Programmierkenntnisse sind nicht erforderlich, allerdings sollte etwas Löterfahrung vorhanden sein. Für die Hülle sind Grundkenntnisse an der Nähmaschine und einfaches Sticken Voraussetzung. Ansonsten ist Geduld, wie bei den meisten DIY-Projekten, ein entscheidender Faktor. Teuer wird NOKOlino auch nicht: An Materialkosten fallen ungefähr **20€** an.  
+Nokolinos Bau nimmt etwa **einen Tag** in Anspruch, das Nähen der Hülle ca. 2 Stunden. Programmierkenntnisse sind nicht erforderlich, allerdings sollte etwas Löterfahrung vorhanden sein. Für die Hülle sind Grundkenntnisse an der Nähmaschine und einfaches Sticken Voraussetzung. Ansonsten ist Geduld, wie bei den meisten DIY-Projekten, ein entscheidender Faktor. Teuer wird NOKOlino auch nicht: An Materialkosten fallen ungefähr **20€** an.  
   
 ### Über dieses Wiki
-In diesem Wiki soll Schritt für Schritt erklärt werden, wie jeder zu seinem (oder seiner?) persönlichen NOKOlino gelangt. Struktur und auch Texte ähneln dem NOKO-Wiki, zur Wiedererkennung, aus Bewährtheitsgründen und natürlich aus Tippfaulheit. Ahem. Zunächst einmal empfehle ich, alle relevanten Teile auf einem Steckbrett zusammenzusetzen und den ATtiny zu programmieren. Das sollte, sofern alles vorhanden ist, etwa eine halbe Stunde in Anspruch nehmen. So kann NOKOlino erst einmal ausführlich getestet und den eigenen Wünschen nach modifiziert werden.
+In diesem Wiki soll Schritt für Schritt erklärt werden, wie jeder zu seinem (oder seiner?) persönlichen NOKOlino gelangt. Struktur und auch Texte ähneln dem Noko-Wiki, zur Wiedererkennung, aus Bewährtheitsgründen und natürlich aus Tippfaulheit. Ahem. Zunächst einmal empfehle ich, alle relevanten Teile auf einem Steckbrett zusammenzusetzen und den ATtiny zu programmieren. Das sollte, sofern alles vorhanden ist, etwa eine halbe Stunde in Anspruch nehmen. So kann Nokolino erst einmal ausführlich getestet und den eigenen Wünschen nach modifiziert werden.
 
 ### Benötigte Software:
 * Linux oder Windows (Mac kann mangels Mac nicht getestet werden)  
@@ -26,7 +28,7 @@ In diesem Wiki soll Schritt für Schritt erklärt werden, wie jeder zu seinem (o
 ## Inhalt
 
 [Home](Home)  
-[Was kann NOKOlino?](Was-kann-NOKOlino)  
+[Was kann Nokolino?](Was-kann-NOKOlino)  
 [Anleitung](Anleitung)  
 [Benötige Module](NOKOlinos-Module)  
 [Liste der elekt. Bauteile](NOKOlinos-Bauteile-Liste)  
