@@ -1,4 +1,4 @@
-![NOKOlino](http://www.nikolairadke.de/NOKOlino/nokolino_klein3.png)
+![NOKO](http://www.nikolairadke.de/Nokolino/nokolino_sidebar.png)
 
 **Navigation**
 
@@ -22,6 +22,6 @@
 [Mitmachen!](Mitmachen)  
 [Feedback](Feedback)  
 [Danke](Danke)  
-[NOKOlino in Make Magazin](NOKOlino-Make)
+[Nokolino in Make Magazin](NOKOlino-Make)
  
   
