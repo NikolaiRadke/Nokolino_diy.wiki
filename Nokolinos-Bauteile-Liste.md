@@ -21,7 +21,7 @@
 Alle diese Teile auf einem Haufen sollte dann so aussehen:  
 (**ACHTUNG:** Das Lademodul stimmt nicht!)  
   
-![Nokolino_Teile](http://www.nikolairadke.de/Nokolino/teile.png)  
+![Nokolino_Teile](http://www.nikolairadke.de/Nokolino_diy/teile.png)  
   
 ### Zum Flashen das ATtiny  
   
