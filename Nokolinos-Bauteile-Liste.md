@@ -9,7 +9,7 @@
 - Lademodul TP4056-Protect  
 - Micro-USB-Buchsenplatine  
   
-### NOKOlino  
+### Nokolino  
   
 **1** Lochstreifenplatine 160x100mm, 2,54mm Rastermaß für eine 6,2x5,9cm-Platine
 **1** Platine 160x100mm, unbedruckt für zwei 6,2x5,9-Platinen  
@@ -21,7 +21,7 @@
 Alle diese Teile auf einem Haufen sollte dann so aussehen:  
 (**ACHTUNG:** Das Lademodul stimmt nicht!)  
   
-![NOKOlino_Teile](http://www.nikolairadke.de/NOKOlino/teile.png)  
+![Nokolino_Teile](http://www.nikolairadke.de/Nokolino/teile.png)  
   
 ### Zum Flashen das ATtiny  
   
@@ -35,4 +35,4 @@ Alle diese Teile auf einem Haufen sollte dann so aussehen:
 - Netzteil, 5V 1A mit Micro-USB-Kabel.
   
 
-[Hier geht es weiter](NOKOlinos-Material).
+[Hier geht es weiter](Nokolinos-Material).
