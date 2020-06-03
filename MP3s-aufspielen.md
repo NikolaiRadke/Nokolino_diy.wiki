@@ -1,10 +1,10 @@
 # MP3s aufspielen
 
-Nun werden die Sprachdateien auf das Modul geladen. Der geneigte Schöpfer hat die Wahl zwischen einem männlichen Sprachset im Verzeichnis [mp3/male](https://github.com/NikolaiRadke/NOKOlino_2/tree/master/mp3/male/) oder einem weiblichen Sprachset im Verzeichnis [mp3/female](https://github.com/NikolaiRadke/NOKOlino_2/tree/master/mp3/female/).  
+Nun werden die Sprachdateien auf das Modul geladen. Der geneigte Schöpfer hat die Wahl zwischen einem männlichen Sprachset im Verzeichnis [mp3/male](https://github.com/NikolaiRadke/Nokolino_diy/tree/master/mp3/male/) oder einem weiblichen Sprachset im Verzeichnis [mp3/female](https://github.com/NikolaiRadke/Nokolino_diy/tree/master/mp3/female/).  
   
 ### Linux  
   
-Für Linux gibt es im Verzeichnis [linux_uploader](https://github.com/NikolaiRadke/NOKOlino_2/tree/master/linux_uploader) ein praktisches **Kommandozeilen-Tool** von [Reinhard Max](https://chiselapp.com/user/rmax/repository/jq6500/home) und liegt bereits kompiliert (x86_64) vor. Das Tools ist OpenSource, aber es ist auch *Beerware* :-). Sein Programmierer ist durstig...  
+Für Linux gibt es im Verzeichnis [linux_uploader](https://github.com/NikolaiRadke/Nokolino_diy/tree/master/linux_uploader) ein praktisches **Kommandozeilen-Tool** von [Reinhard Max](https://chiselapp.com/user/rmax/repository/jq6500/home) und liegt bereits kompiliert (x86_64) vor. Das Tools ist OpenSource, aber es ist auch *Beerware* :-). Sein Programmierer ist durstig...  
   
 1. Testen, ob ``` ./jq6500 ``` läuft.  
 2. Wenn nicht, muss es selbst kompiliert werden. Dazu einfach ``` make ``` eingeben. 
@@ -19,7 +19,7 @@ Für Linux gibt es im Verzeichnis [linux_uploader](https://github.com/NikolaiRad
 
 ### Windows  
   
-Hier ergibt sich eine Besonderheit: Sobald NOKO eingesteckt wird, öffnet das MP3-Modul eine **Benutzeroberfläche**, mit der einfach Dateien kopiert werden können. Sehr praktisch. Aber leider auf Chinesisch...   
+Hier ergibt sich eine Besonderheit: Sobald Nokolino eingesteckt wird, öffnet das MP3-Modul eine **Benutzeroberfläche**, mit der einfach Dateien kopiert werden können. Sehr praktisch. Aber leider auf Chinesisch...   
 1. Zweiten Tabulator anwählen.  
 2. Den Knopf rechts drücken.  
 3. Im Auswahlmenü das Quellverzeichnis und anschließend die MP3s zum Aufspielen wählen.  
