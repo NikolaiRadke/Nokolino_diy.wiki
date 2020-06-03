@@ -1,6 +1,6 @@
 # Der ATtiny
 
-NOKOlinos Hirn, ein **ATtiny85** oder der (unwesentlich) preisgünstigere **ATtiny45**, muss natürlich vorher mit der Software beschrieben werden.  
+Nokolinos Hirn, ein **ATtiny85** oder der (unwesentlich) preisgünstigere **ATtiny45**, muss natürlich vorher mit der Software beschrieben werden.  
 
 Wer sich nicht auskennt und keinen entsprechenden Programmer zur Hand hat, dem sei hier geholfen: Der ATtiny lässt sich über seine **ICSP**-Schnittstelle (In-Circuit Serial Programming) mit Hilfe eines **Arduinos**, **Arduino-IDE** und eines **10µF-Elkos** leicht programmieren.
 
@@ -29,7 +29,7 @@ Nun ist die ATtiny-Unterstützung installiert. Jetzt muss der Arduino vorbereite
 
 Verbindung trennen und den Arduino wie folgt mit dem ATtiny verbinden, dabei den **Elko** nicht vergessen: 
   
-![ATTINY-ARDUINO](http://www.nikolairadke.de/NOKOlino/attiny_steckplatine_4.png)  
+![ATTINY-ARDUINO](http://www.nikolairadke.de/Nokolino_diy/attiny_steckplatine_4.png)  
 
 **Hinweis für den Arduino Mega**  
 Bei den großen Brüdern gilt eine andere Pinbelegung:
@@ -45,7 +45,7 @@ Bei manchen **Klonen** wird *Pin 1* nicht mit *Pin 53* verbunden, sondern mit *P
 
 ### Bootloader flashen  
   
-Der ATtiny benötigt einen Bootloader, um starten zu können. Dabei wird auch die Frequenz festgelegt. NOKOlinos ATtiny läuft mit 8 Mhz und dem internen Taktgeber.  
+Der ATtiny benötigt einen Bootloader, um starten zu können. Dabei wird auch die Frequenz festgelegt. Nokolinos ATtiny läuft mit 8 Mhz und dem internen Taktgeber.  
 
 1. Den Arduino wieder mit dem PC verbinden. Unter ``` Werkzeuge > Port ``` ggf. wieder den verbundenen Port anpassen.
 2. Unter ``` Werkzeuge > Programmer > Arduino as ISP ``` einstellen.  
@@ -56,18 +56,18 @@ Der ATtiny benötigt einen Bootloader, um starten zu können. Dabei wird auch di
   
 Nach einigen Sekunden ist der Bootloader gebrannt und der ATtiny kann mit eigenen Sketchen bespielt werden.  
   
-### NOKOlino-Firmware flashen
+### Nokolino-Firmware flashen
 
-Jetzt fehlt noch der entsprechende Sketch. Es liegen zwei Programme vor **NOKOlino.ino** und **NOKOlino_easy.ino**. NOKOlino_easy.ino dient zu Lernzwecken, um NOKOlinos Programmablauf besser nachvollziehen zu können. Die eigentliche und umfangreichere Software ist jedoch NOKOlino.ino und soll jetzt installiert werden. Dazu wird zunächst **NOKOlino.ino** in der IDE geöffnet.
+Jetzt fehlt noch der entsprechende Sketch. Es liegen zwei Programme vor **Nokolino.ino** und **Nokolino_easy.ino**. Nokolino_easy.ino dient zu Lernzwecken, um Nokolinos Programmablauf besser nachvollziehen zu können. Die eigentliche und umfangreichere Software ist jedoch Nokolino.ino und soll jetzt installiert werden. Dazu wird zunächst **Nokolino.ino** in der IDE geöffnet.
   
 Die Software ist mit meines Erachtens monstertypischen Voreinstellungen ausgerüstet. Es muss nur wenig eingestellt werden:
   
-1. Soll NOKOlino erst als Steckbrett ausgetestet werden, so sollte in dies in Zeile **35** definiert werden.  
-2. Die Lautstärke kann in Zeile **32**  angepasst werden. 25 ist ideal für NOKOlino, 22 für NOKOlina. Einfach ausprobieren.    
+1. Soll Nokolino erst als Steckbrett ausgetestet werden, so sollte in dies in Zeile **35** definiert werden.  
+2. Die Lautstärke kann in Zeile **32**  angepasst werden. 25 ist ideal für Nokolino, 22 für Nokolina. Einfach ausprobieren.    
 3. Voice-Set in Zeile **38** und **39** bzw. für ein eigenes Set **40** auswählen.  
 4. (Optional) Sprachintervall in Zeile **31** einstellen (10 = 10 Minuten ist voreingestellt).
 5. (Optional) Batteriewarnung deaktivieren in Zeile **64**.  
-6. (Optional) NOKOlino sagt Piep beim Starten. Das kann hier deaktiviert werden.
+6. (Optional) Nokolino sagt Piep beim Starten. Das kann hier deaktiviert werden.
 7. (Optional) Wenn ein Lichtsensor verwendet wird, kann er hier aktiviert werden.  
 6. Sketch hochladen.  
   
