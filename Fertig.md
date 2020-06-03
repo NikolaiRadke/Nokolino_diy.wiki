@@ -2,7 +2,7 @@
 
 **Tatsächlich.** Das ging doch relativ schnell, oder? Und hier ist der Tutorial-Nokolino:
   
-![NOKOlino ist fertig](http://www.nikolairadke.de/Nokolino_diy/nokolino_fertig.png)  
+![Nokolino ist fertig](http://www.nikolairadke.de/Nokolino_diy/nokolino_fertig.png)  
   
 ### Noch was?
   
