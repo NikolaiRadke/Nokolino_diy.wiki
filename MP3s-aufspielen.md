@@ -45,8 +45,8 @@ Als heitere Idee fehlt auf etlichen Modulen die Oberfläche. Sie manuell im Inte
 Das konnte ich mangels Hardware leider noch nicht testen, sollte aber wie unter **Linux** ablaufen
 
 ### Ich kann mich nicht entscheiden... ich möchte das Modul später beschreiben!  
-Das ist kein Problem. Allerdings wird ein fertiger NOKOlino durch den USB-Port des MP3-Moduls mit Strom versorgt und kann so nicht beschrieben werden. Dazu muss vorher der **ATtiny** aus dem **Sockel** genommen werden. Außerdem sollte dann der **Taster** vor dem Modul noch nicht eingelötet sein, da es sonst nur ein Winkel-USB-Stecker verwendet werden kann.    
+Das ist kein Problem. Allerdings wird ein fertiger Nokolino durch den USB-Port des MP3-Moduls mit Strom versorgt und kann so nicht beschrieben werden. Dazu muss vorher der **ATtiny** aus dem **Sockel** genommen werden. Außerdem sollte dann der **Taster** vor dem Modul noch nicht eingelötet sein, da es sonst nur ein Winkel-USB-Stecker verwendet werden kann.    
 
 ### Das Modul ist beschrieben. Und nun?
 
-Nun wird ein Prototyp erstellt, um NOKOlino auszuprobieren! [Endlich!](https://github.com/NikolaiRadke/NOKOlino_2/wiki/Prototyp)  
+Nun wird ein Prototyp erstellt, um Nokolino auszuprobieren! [Endlich!](https://github.com/NikolaiRadke/Nokolino_diy/wiki/Prototyp)  
