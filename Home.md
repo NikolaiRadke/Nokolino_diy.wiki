@@ -1,5 +1,5 @@
-# Nokolino
-
+# ![Nokolino](http://www.nikolairadke.de/Nokolino/nokolino_back.jpg)  
+  
 *** **Achtung, wird gerade überarbeitet** ***
 
 Dieses Wiki bezieht sich auf den Nokolino für jedermann. Für jene, die eine **gedruckte Schaltung** bevorzugen, gibt es das Repository [Nokolino_pcb](https://github.com/NikolaiRadke/Nokolino_pcb/wiki). Für den erlesenen Kreis der **Bausatzbesitzer** ist dieses Repository [Nokolino](https://github.com/NikolaiRadke/Nokolino/wiki) gedacht.
@@ -11,7 +11,7 @@ So wie sein großer Bruder Noko spricht Nokolino frech und fröhlich mit seiner 
 
 Ein gut gepolsteter Nokolino übersteht auch gut meterhohe Stürze und neugierige (Klein-)Kinderhände - und sollte es gar kein Monster sein, passt ein Nokolino-Inneres auch hervorragend in eine alte Spieluhr als **Spielwerkersatz**, vielleicht mit anderen Sounds oder Liedern.   
   
-![NOKOlino stilisiert](http://www.nikolairadke.de/NOKOlino/nokolino_5.png)
+![NOKOlino stilisiert](http://www.nikolairadke.de/Nokolino/nokolino.png)  
   
 ### Voraussetzungen  
 Nokolinos Bau nimmt etwa **einen Tag** in Anspruch, das Nähen der Hülle ca. 2 Stunden. Programmierkenntnisse sind nicht erforderlich, allerdings sollte etwas Löterfahrung vorhanden sein. Für die Hülle sind Grundkenntnisse an der Nähmaschine und einfaches Sticken Voraussetzung. Ansonsten ist Geduld, wie bei den meisten DIY-Projekten, ein entscheidender Faktor. Teuer wird NOKOlino auch nicht: An Materialkosten fallen ungefähr **20€** an.  
