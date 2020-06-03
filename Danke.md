@@ -25,7 +25,7 @@ Verwendete Ressourcen:
 - **Arduino Board und IDE** - [www.arduino.cc](http://www.arduino.cc)  
 - **ATtiny Core** - [David A. Mellis](https://github.com/damellis)  
 - **JQ6500 Uploader** - [Reinhard Max](https://chiselapp.com/user/rmax/repository/jq6500/home)  
-- **Hülleninspiration - Ninni** - [RevoluzZa Blog](http://blog.revoluzzza.com/2009/02/25/tutorial-hopw-to-sew-a-revoluzzzionary-monster-wie-man-ein-revoluzzzionares-monster-naht/)  
+- **Hülleninspiration - Ninni** - [RevoluzZa Blog](http://blog.revoluzzza.com/2009/02/25/tutorial-how-to-sew-a-revoluzzzionary-monster-wie-man-ein-revoluzzzionares-monster-naht/)  
 - **VCC messen** - [Tim on mikrocontroller.net](https://www.mikrocontroller.net/topic/315667)  
 
 Zum Schluss auch an den **Heise-Verlag** für Vorstellung des Rackers im Heise-Ticker und in Make-Magazin, in dem Noko schon viel Verbreitung erfahren hatte und Nokolino daher nicht fehlen darf: [Nokolino im Make-Magazin](Nokolino-Make)  
