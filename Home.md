@@ -2,7 +2,7 @@
 
 *** **Achtung, wird gerade überarbeitet** ***
 
-Dieses Wiki bezieht sich auf den Nokolino für jedermann. Für jene, die eine **gedruckte Schaltung** bevorzugen, gibt es das Repository [Nokolino_2](https://github.com/NikolaiRadke/NOKOlino_2/wiki). Für den erlesenen Kreis der **Bausatzbesitzer** ist dieses Repository [Nokolino](https://github.com/NikolaiRadke/Nokolino/wiki) gedacht.
+Dieses Wiki bezieht sich auf den Nokolino für jedermann. Für jene, die eine **gedruckte Schaltung** bevorzugen, gibt es das Repository [Nokolino_pcb](https://github.com/NikolaiRadke/Nokolino_pcb/wiki). Für den erlesenen Kreis der **Bausatzbesitzer** ist dieses Repository [Nokolino](https://github.com/NikolaiRadke/Nokolino/wiki) gedacht.
 
 Stand: 03.08.2019 - [Neues im Wiki](https://github.com/NikolaiRadke/Nokolino_diy/wiki/Neues-im-Wiki)    
   
