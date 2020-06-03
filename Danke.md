@@ -5,7 +5,7 @@ an alle Leute, die bei der Entwicklung mitgeholfen haben:
 * **Mein Vater** für Verstärkerdesign, Konstruktionsdesign, viel Lötarbeit  und technischer Unterstützung.  
 * **Meine Mutter** für Hinweise zur Monsterhülle.  
 * **Nora Lindner** für Näharbeit und Hüllenkonstruktion sowie Sprach- und Rechtschreibkorrekuren.  
-* **Carsten Caniglia** für NOKOlinos (und NOKOs) Stimme. Hier ist seine [Homepage](https://filmmakers.de/carsten-caniglia).  
+* **Carsten Caniglia** für Nokolinos (und Nokos) Stimme. Hier ist seine [Homepage](https://filmmakers.de/carsten-caniglia).  
 * **Norma Anthes** für die weibliche Stimme. Hier ist ihre [Homepage](http://norma-anthes.de).   
 * **Helga Hanssen (Make:)** für die Vorstellung im Heise-Ticker und im Magazin.  
 * **Make: Magazin** für die Maker Faires und die Bausätze.  
@@ -16,7 +16,7 @@ Und an die Communitiy für Verbesserungen und Fehlerkorrekturen:
 * **"mettmaniac** für Hinweise, wie der ATtiny mit einem Arduino Mega bespielt werden kann.  
 * **Horst Friedrich** - für die Phototransistor-Idee.
 * **Daniel Bachfeld** - für die kabellose QI-Idee.
-* **Thomas Stolt** - für Fehlerkorrekturen und NOKOlino_2.  
+* **Thomas Stolt** - für Fehlerkorrekturen und Nokolino_pcb.  
 * **"Nickneck"** - für das "Übersetzen" des JQ6500 Uploaders.  
 * **Reinhard Max*** - für das Upload-Tool und das Rettungs-Tool.  
 
@@ -28,6 +28,6 @@ Verwendete Ressourcen:
 - **Hülleninspiration - Ninni** - [RevoluzZa Blog](http://blog.revoluzzza.com/2009/02/25/tutorial-hopw-to-sew-a-revoluzzzionary-monster-wie-man-ein-revoluzzzionares-monster-naht/)  
 - **VCC messen** - [Tim on mikrocontroller.net](https://www.mikrocontroller.net/topic/315667)  
 
-Zum Schluss auch an den **Heise-Verlag** für Vorstellung des Rackers im Heise-Ticker und in Make-Magazin, in dem NOKO schon viel Verbreitung erfahren hatte und NOKOlino daher nicht fehlen darf: [NOKOlino im Make-Magazin](Nokolino-Make)  
+Zum Schluss auch an den **Heise-Verlag** für Vorstellung des Rackers im Heise-Ticker und in Make-Magazin, in dem Noko schon viel Verbreitung erfahren hatte und NOKOlino daher nicht fehlen darf: [Nokolino im Make-Magazin](Nokolino-Make)  
 
 **Vielen Dank!**  
