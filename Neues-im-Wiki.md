@@ -2,6 +2,9 @@ Im Laufe der Zeit gibt es immer kleine Änderungen - naja, Fehlerkorrekturen, od
 
 Die Änderungen an der Software werden ja bereits dokumentiert: [NEWS](https://github.com/NikolaiRadke/NOKOlino/blob/master/NEWS.md)  
 
+## 2020
+* 01.06.2020** Das Wiki wird überarbeitet. Bitte habt etwas Geduld.  
+
 ## 2019  
 
 * **03.08.2019** Optionales Feature zum Neubespielen das MP3-Moduls via USB hinzugefügt.  
