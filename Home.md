@@ -1,6 +1,4 @@
 # ![Nokolino](http://www.nikolairadke.de/Nokolino/nokolino_back.jpg)  
-  
-*** **Achtung, wird gerade überarbeitet** ***
 
 Dieses Wiki bezieht sich auf den Nokolino für jedermann. Für jene, die eine **gedruckte Schaltung** bevorzugen, gibt es das Repository [Nokolino_pcb](https://github.com/NikolaiRadke/Nokolino_pcb/wiki). Für den erlesenen Kreis der **Bausatzbesitzer** ist dieses Repository [Nokolino](https://github.com/NikolaiRadke/Nokolino/wiki) gedacht.
 
@@ -28,20 +26,20 @@ In diesem Wiki soll Schritt für Schritt erklärt werden, wie jeder zu seinem (o
 ## Inhalt
 
 [Home](Home)  
-[Was kann Nokolino?](Was-kann-NOKOlino)  
+[Was kann Nokolino?](Was-kann-Nokolino)  
 [Anleitung](Anleitung)  
-[Benötige Module](NOKOlinos-Module)  
-[Liste der elekt. Bauteile](NOKOlinos-Bauteile-Liste)  
-[Benötigtes Material](NOKOlinos-Material)  
+[Benötige Module](Nokolinos-Module)  
+[Liste der elekt. Bauteile](Nokolinos-Bauteile-Liste)  
+[Benötigtes Material](Nokolinos-Material)  
 [Einkaufsliste](Einkaufsliste)  
 [Der ATtiny](Attiny)  
 [MP3s aufspielen](MP3s-aufspielen)  
 [Bauanleitung Prototyp](Prototyp)  
-[Bauanleitung Technik](NOKOlino_Technik)  
-[Teil 1: Hauptplatine](1_NOKOlino_Platine)  
-[Teil 2: Stromversorgung](2_NOKOlino_Stromversorgung)  
+[Bauanleitung Technik](Nokolino_Technik)  
+[Teil 1: Hauptplatine](1_Nokolino_Platine)  
+[Teil 2: Stromversorgung](2_Nokolino_Stromversorgung)  
 [Teil 3: Abschließende Arbeiten](3_Abschliessende_Arbeiten)  
-[Bauanleitung Monster](NOKOlino_Huelle)  
+[Bauanleitung Monster](Nokolino_Huelle)  
 [Fertig](Fertig)  
 [Mitmachen](Mitmachen)  
 [Feedback](Feedback)  
