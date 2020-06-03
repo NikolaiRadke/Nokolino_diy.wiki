@@ -4,7 +4,7 @@
 
 Dieses Wiki bezieht sich auf den Nokolino für jedermann. Für jene, die eine **gedruckte Schaltung** bevorzugen, gibt es das Repository [Nokolino_pcb](https://github.com/NikolaiRadke/Nokolino_pcb/wiki). Für den erlesenen Kreis der **Bausatzbesitzer** ist dieses Repository [Nokolino](https://github.com/NikolaiRadke/Nokolino/wiki) gedacht.
 
-Stand: 03.08.2019 - [Neues im Wiki](https://github.com/NikolaiRadke/Nokolino_diy/wiki/Neues-im-Wiki)    
+Stand: 03.06.2020 - [Neues im Wiki](https://github.com/NikolaiRadke/Nokolino_diy/wiki/Neues-im-Wiki)    
   
 **Hey Du! Komm mal her!**  
 So wie sein großer Bruder Noko spricht Nokolino frech und fröhlich mit seiner Umgebung. Aber im Gegensatz zu Noko ist er eigensinniger - kein Radio, kein Display, kein Schnickschnack. Nur ein Ein- und Ausschalter sowie ein großer Button. Dafür ist er klein, gibt ab und an Kommentare von sich, kann tagelang aktiv bleiben und ist, im Gegensatz zu seinem großen Bruder, sehr leicht zu bauen.
