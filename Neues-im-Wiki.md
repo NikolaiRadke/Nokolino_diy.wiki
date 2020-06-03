@@ -1,6 +1,6 @@
 Im Laufe der Zeit gibt es immer kleine Änderungen - naja, Fehlerkorrekturen, oder Verbesserungen, die ich natürlich im Wiki einpflege. Damit der geneigte Nokolino-Fan weiß, ob sich ein neuer Blick lohnt, notiere ich nun die Änderungen hier auf dieser Seite.
 
-Die Änderungen an der Software werden ja bereits dokumentiert: [NEWS](https://github.com/NikolaiRadke/Nokolino/blob/master/NEWS.md)  
+Die Änderungen an der Software werden ja bereits dokumentiert: [NEWS](https://github.com/NikolaiRadke/Nokolino_diy/blob/master/NEWS.md)  
 
 ## 2020
 * 01.06.2020** Das Wiki wird überarbeitet. Bitte habt etwas Geduld.  
