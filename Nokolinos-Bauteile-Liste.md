@@ -19,7 +19,7 @@
 **4** Tastkappen  
   
 Alle diese Teile auf einem Haufen sollte dann so aussehen:  
-(**ACHTUNG:** Das Lademodul stimmt nicht!)  
+(**ACHTUNG:** Das Lademodul stimmt nicht! Es hat keine Schutzschaltung!)  
   
 ![Nokolino_Teile](http://www.nikolairadke.de/Nokolino_diy/teile.png)  
   
