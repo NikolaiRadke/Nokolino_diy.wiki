@@ -1,12 +1,12 @@
 # Module
 
-NOKOlino benötigt einige Module und elektronische sowie mechanische Teile, die hier einzeln aufgeführt werden. Zunächst werden die Module beschrieben. Auf der nächsten Seite folgt eine Liste aller verwendeten Bauteile.
+Nokolino benötigt einige Module und elektronische sowie mechanische Teile, die hier einzeln aufgeführt werden. Zunächst werden die Module beschrieben. Auf der nächsten Seite folgt eine Liste aller verwendeten Bauteile.
 
 *Fotos: Nikolai Radke*
 
 ### ATtiny  
   
-![ATtiny](http://www.nikolairadke.de/NOKOlino/attiny.png)  
+![ATtiny](http://www.nikolairadke.de/Nokolino_diy/attiny.png)  
   
 Ein Microcontroller aus dem Hause ATMEL, eng verwandt mit den **Arduinos**: Ebenso einfach zu programmieren, robust, stromsparend und sehr SEHR klein - ideal für ein kleines Monster oder andere kleinere Projekte. Für NOKOlino kommen der **ATtiny85** (8kb Flash, 512 Bytes RAM, 512 Bytes EEPROM) oder der **ATtiny45** (4kb Flash, 256 Bytes RAM, 256 Bytes EEPROM) in Frage. Der preisliche Unterschied liegt bei nur wenigen Cent. Die Controller gibt es ab etwa **1€**.  
 
@@ -16,7 +16,7 @@ Auch für dieses Wiki gilt: **Es sind keine Programmierkenntnisse nötig**. Die 
   
 ### MP3-Modul JQ6500  
   
-![JQ6500](http://www.nikolairadke.de/NOKOlino/mp3modul.png)  
+![JQ6500](http://www.nikolairadke.de/Nokolino_diy/mp3modul.png)  
   
 Wie auch bei NOKO verrichtet im NOKOlino ein **JQ6500-16p** seinen Dienst. Allerdings handelt es sich hierbei um die 16P-Variante, also mit 16 statt mit 28 Pins, wie beim JQ6500-28p. Anstelle einer SD-Karte wird hier der moduleigene Flashspeicher verwendet. **2 MByte bzw. 16 MBit** sind nicht gerade überwältigend, aber um NOKOlinos Sprüche in guter Qualität wiederzugeben genau ausreichend. Es kann passieren, eine Variante mit nur **1 MByte bzw. 8 MBit** zu erwischen. Auch die wird berücksichtigt.  
 
@@ -26,25 +26,25 @@ Bespielt wird das Modul unter Windows über eine attraktive chinesische Oberflä
   
 ### Lautsprecher
   
-![NOKOlino Lautsprecher](http://www.nikolairadke.de/NOKOlino/lautsprecher.png)
+![NOKOlino Lautsprecher](http://www.nikolairadke.de/Nokolino_diy/lautsprecher.png)
 
 Damit NOKOlino ordentlich Krach machen kann, wird ein VISATON K20.40 **2W 8Ohm** Lautsprecher verwendet. Er hat für seine geringen Maße von **20x40x7,5mm** einen erstaunlich satten Klang, Bauform und Tiefe machen den Einbau in den NOKOlino besonders einfach. Preis pro Stück: **4,50€**.
   
 ### Akku  
   
-![NOKOlino Akku](http://www.nikolairadke.de/NOKOlino/akku.png)  
+![NOKOlino Akku](http://www.nikolairadke.de/Nokolino_diy/akku.png)  
   
 Als netzunabhängige Stromversorgung dient ein Lithium-Polymer Akku mit 3,7V und 1000mAh, damit sollte NOKOlino etwa **60 Stunden** ohne Stromnetz überstehen. Der verwendete Akku hat die Maße 48x30x9mm und verfügt über einen Überlastungsschutz. Zu haben ist er ab etwa **5,50€**  
   
 ### Lademodul TP4056-Protect  
 
-![NOKOlino Lademodul](http://www.nikolairadke.de/NOKOlino/lademodul.png)  
+![NOKOlino Lademodul](http://www.nikolairadke.de/Nokolino_diy/lademodul.png)  
   
 Geladen wird NOKOlinos Akku über dieses Modul mit **5V, 1A**. Im Gegensatz zu NOKOs TP4056 hat dieses Modul einen Entladeschutz, der bei NOKO durch den Step-Up gewährleistet wird. Dieses Modul kostet aber ähnlich viel bzw. wenig. Es ist ab **1€** zu haben. Aus China gibt es 10 für 2€... Beim Kauf auf die **6 Anschlüsse** achten!  
   
 ### Micro-USB-Buchse
   
-![NOKOlino Ladebuchse](http://www.nikolairadke.de/NOKOlino/usb_buchse.png)  
+![NOKOlino Ladebuchse](http://www.nikolairadke.de/Nokolino_diy/usb_buchse.png)  
   
 Über diese Buchse wird NOKOlino aufgeladen. Die beiden Löcher dienen zur Zugentlastung der Anschlusskabel. Sie ist klein und kann seitlich in seinem Bein angebracht werden. So kann NOKOlinos ansonsten geringer Stromhunger mit einem handelsüblichen Handyladegerät mit Micro-USB-Kabel aufgeladen werden. Ab etwa **1€** ist sie zu haben.     
   
