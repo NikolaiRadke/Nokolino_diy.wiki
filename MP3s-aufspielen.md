@@ -16,7 +16,8 @@ Für Linux gibt es im Verzeichnis [linux_uploader](https://github.com/NikolaiRad
   ``` ./jq6500 -W ../mp3/female/mp3_32MBit/* ``` (32 MBit, weiblich)   
   ``` ./jq6500 -W ../mp3/male/mp3_16MBit/* ``` (16 MBit, männlich)   
   ``` ./jq6500 -W ../mp3/female/mp3_16MBit/* ``` (16 MBit, weiblich)   
-
+  ``` ./jq6500 -W ../mp3/male/mp3_8MBit/* ``` (8 MBit, männlich)  
+    
 ### Windows  
   
 Hier ergibt sich eine Besonderheit: Sobald Nokolino eingesteckt wird, öffnet das MP3-Modul eine **Benutzeroberfläche**, mit der einfach Dateien kopiert werden können. Sehr praktisch. Aber leider auf Chinesisch...   
