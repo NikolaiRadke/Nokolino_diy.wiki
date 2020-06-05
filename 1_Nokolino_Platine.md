@@ -24,7 +24,7 @@ Nun geht es um die Wurst! Die **Bauteile** werden auf die Platine gelötet, der 
   
 Jetzt wird der **ATtiny** auf den Sockel gesteckt, der **Lautsprecher** mit den beiden **M2-Schrauben** samt Muttern auf die obere Platine geschraubt und an **VIN** und **GND** Kabel zum Testen angebracht. Am Ende sollte das Ganze etwa so aussehen:  
 
-![Nokolino Mittlere Platine](http://www.nikolairadke.de/Nokolino/mittlere_platine.png)  
+![Nokolino Mittlere Platine](http://www.nikolairadke.de/Nokolino_diy/mittlere_platine.png)  
   
 Es ist Zeit, die Schaltung zu testen. Einfach eine Spannung von **3,6-5V** an die **VIN**- und **GND**-Kabel anlegen, kurz warten und die Tasten drücken. 
   
